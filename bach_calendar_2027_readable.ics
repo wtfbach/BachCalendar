@@ -1,1223 +1,1228 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//OpenAI//Bach Calendar 2027//EN
+PRODID:-//WTF Bach//Bach Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Bach Calendar — 2027
-X-WR-CALDESC:2027 annual edition generated from the existing 50-year first-run calendar plus the January prototype. Working draft; source audit and descriptions remain in progress.
+X-WR-CALNAME:J.S. Bach. The Ultimate Calendar
+X-WR-CALDESC:What Happened Today in the Life of J.S. Bach? Music, Performan
+ ces, Documents, Births and Deaths. Brought to you by WTF Bach.
 BEGIN:VEVENT
-UID:f791b978-7058-4551-a5d7-fb37f012c4f0@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270101-bwvs-134a-190-41-16-171-248-iv-143@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Christiane Sophia Bach — baptism
-DESCRIPTION:Christiane Sophia (also recorded as Christiana Benedicta Louisa)\, daughter of J.S. Bach\, was baptized on 1 January 1730.
+SUMMARY:BWVs 134a, 190, 41, 16, 171, 248/IV, 143
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nNew Year's Day.\n\nAlso obse
+ rved in the Lutheran church as the Feast of the Circumcision.\n\nWorks ass
+ ociated with today:\n\nDich loben die lieblichen Strahlen der Sonne\, Anh.
+  6 (performed in Köthen on 1 January 1720)\;\nA New Year's congratulatory
+  cantata\, Anh. 8 (performed on 1 January 1723)\;\nDie Zeit\, die Tag und 
+ Jahre macht\, BWV 134a (first performed on 1 January 1719 in Köthen)\;\nS
+ inget dem Herrn ein neues Lied\, BWV 190 (1 January 1724)\;\nJesu\, nun se
+ i gepreiset\, BWV 41 (1 January 1725)\;\nHerr Gott\, dich loben wir\, BWV 
+ 16 (1 January 1726)\;\nGott\, wie dein Name\, so ist auch dein Ruhm\, BWV 
+ 171 (1 January 1729\, though some sources suggest a later date)\;\nFallt m
+ it Danken\, fallt mit Loben\, BWV 248/IV (1 January 1735).\n\nLobe den Her
+ rn\, meine Seele\, BWV 143\, has also been proposed as a New Year's work f
+ rom around 1709–1711\, but its attribution to Bach is disputed.\n\nBroug
+ ht to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:742008f4-d5ec-4e0a-acd8-77bc258a5a76@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270101-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:New Year's Day — 
-DESCRIPTION:Cantatas associated with New Year's Day: Lobe den Herrn\, meine Seele\, BWV 143\; Die Zeit\, die Tag und Jahre macht\, BWV 134a\; Singet dem Herrn ein neues Lied\, BWV 190\; Jesu\, nun sei gepreiset\, BWV 41\; Herr Gott\, dich loben wir\, BWV 16\; Gott\, wie dein Name\, so ist auch dein Ruhm\, BWV 171\; Fallt mit Danken\, fallt mit Loben\, BWV 248.4.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiane Sophia (also reco
+ rded as Christiana Benedicta Louisa)\, daughter of J.S. Bach\, was baptize
+ d on 1 January 1730.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
 END:VEVENT
-
 BEGIN:VEVENT
-UID:7ea45390-63d3-4bdb-97a7-dc5319b6a931@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:New Year’s Day — Bach cantatas
-DESCRIPTION:New Year’s Day cantatas associated with J.S. Bach: BWV 134a (first performed 1 January 1719\, Köthen)\; BWV 190 (1 January 1724\, Leipzig\; instrumental parts partly lost)\; BWV 41 (1 January 1725\, Leipzig)\; BWV 16 (1 January 1726\, Leipzig)\; BWV 171 (1 January 1729\, though some sources suggest a later date)\; and Christmas Oratorio Part IV\, BWV 248/IV (1 January 1735\, Leipzig). BWV 143 is a possible New Year’s work from 1709–1711\, but its attribution to Bach is disputed.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ecafab14-decf-46e3-b18d-5cf986bbba39@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:BWV 153 — first performance
-DESCRIPTION:J.S. Bach’s cantata Schau\, lieber Gott\, wie meine Feind\, BWV 153\, was first performed on 2 January 1724 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:daba9ca4-e92b-4358-b710-478c6c2e6b3c@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas Oratorio\, Part V — first performance
-DESCRIPTION:J.S. Bach’s Christmas Oratorio\, Part V\, BWV 248/V\, was first performed on 2 January 1735 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:45bafe92-94ae-4d1a-a6cb-4582a9669efa@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270103-bwvs-153-58-248@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:First Sunday after New Year — 
-DESCRIPTION:Cantatas associated with First Sunday after New Year: Schau\, lieber Gott\, wie meine Feind\, BWV 153\; Ach Gott\, wie manches Herzeleid\, BWV 58\; Ehre sei dir\, Gott\, gesungen\, BWV 248.5.
+SUMMARY:BWVs 153, 58, 248.5
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n\nFirst Sunday after New Yea
+ r.\n\nCantatas associated with today:\n\nSchau\, lieber Gott\, wie meine F
+ eind\, BWV 153\;\nAch Gott\, wie manches Herzeleid\, BWV 58\;\nEhre sei di
+ r\, Gott\, gesungen\, BWV 248.5.\n\nThis is the BETA version of this calen
+ dar. If you see errors or inaccuracies\, please let us know at Bach@wtfbac
+ h.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:faf27267-17d5-4f15-b770-ba7659a78c4d@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:Second Sunday after Christmas (2027)
-DESCRIPTION:Movable liturgical marker for the Bach calendar\; keep liturgical position distinct from exact historical performance dates.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:f2edcd7e-bbe3-4821-ac98-e0b53f8d818c@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270104-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Christiane Sophia Bach — death
-DESCRIPTION:Christiane Sophia\, daughter of J.S. Bach\, died on 4 January 1730.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiane Sophia\, daughter
+  of J.S. Bach\, died on 4 January 1730.\n\nBrought to you by WTF Bach. Sub
+ scribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:65552c39-1912-4559-9259-7bbe3bbae7fc@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270105-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Köthen court performance payment — reported
-DESCRIPTION:A source-based January audit records Bach receiving 24 thalers for performances connected with New Year festivities at the Köthen court on 5 January 1728. Provisional: documentary detail needs source verification.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach receiving 24 thalers fo
+ r performances connected with New Year festivities at the Köthen court on
+  5 January 1728.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1c6f48ca-9fb3-4289-8a83-9f70d411b0cb@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270106-bwvs-65-123-248-vi@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Epiphany (fixed feast)
-DESCRIPTION:Epiphany is observed on 6 January.
+SUMMARY:BWVs 65, 123, 248/VI
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEpiphany.\n\nCantatas associ
+ ated with today:\n\nSie werden aus Saba alle kommen\, BWV 65 (first perfor
+ med 6 January 1724)\;\nLiebster Immanuel\, Herzog der Frommen\, BWV 123 (f
+ irst performed 6 January 1725)\;\nand Christmas Oratorio\, Part VI\, BWV 2
+ 48/VI (first performed 6 January 1735).\n\nThis is the BETA version of thi
+ s calendar. If you see errors or inaccuracies\, please let us know at Bach
+ @wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:b2d20c13-dd1b-462b-a7a3-46a86e173267@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Epiphany — 
-DESCRIPTION:Cantatas associated with Epiphany: Sie werden aus Saba alle kommen\, BWV 65\; Liebster Immanuel\, Herzog der Frommen\, BWV 123\; Herr\, wenn die stolzen Feinde schnauben\, BWV 248.6.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:678b940f-a7d0-4d6b-bed0-98c7241b25fc@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Epiphany — Bach cantatas
-DESCRIPTION:Epiphany is celebrated on 6 January. Bach’s cantata Sie werden aus Saba alle kommen\, BWV 65\, was first performed on 6 January 1724\; Liebster Immanuel\, Herzog der Frommen\, BWV 123\, on 6 January 1725\; and Christmas Oratorio Part VI\, BWV 248/VI\, on 6 January 1735.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:e7a84dda-9342-42a6-93eb-b938861b6b1e@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:BWV 154 — first performance
-DESCRIPTION:J.S. Bach’s cantata Mein liebster Jesus ist verloren\, BWV 154\, was first performed on 9 January 1724 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:0b5b40e2-f8fc-466c-b032-e556a9893ce4@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270110-bwvs-154-124-32@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Epiphany I — 
-DESCRIPTION:Cantatas associated with Epiphany I: Mein liebster Jesus ist verloren\, BWV 154\; Meinen Jesum laß ich nicht\, BWV 124\; Liebster Jesu\, mein Verlangen\, BWV 32.
+SUMMARY:BWVs 154, 124, 32
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEpiphany I.\n\nCantatas asso
+ ciated with today:\n\nMein liebster Jesus ist verloren\, BWV 154\;\nMeinen
+  Jesum laß ich nicht\, BWV 124\;\nLiebster Jesu\, mein Verlangen\, BWV 32
+ .\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:2bc08c26-931f-4342-bc7e-01f45492c655@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270110-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:First Sunday after Epiphany (2027)
-DESCRIPTION:Movable liturgical marker. Attach cantatas to this liturgical position separately from exact historical first-performance dates.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 10 January 1739\, Johann 
+ Elias Bach wrote that J.S. Bach’s new keyboard works were being prepared
+  for publication for the Easter Fair. The identification with Clavier-Übu
+ ng III is reported in the source tradition and should be treated cautiousl
+ y.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:236492f1-c240-48d3-8970-a421cc0ccf0d@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Johann Elias Bach letter — publication news
-DESCRIPTION:On 10 January 1739\, Johann Elias Bach wrote that J.S. Bach’s new keyboard works were being prepared for publication for the Easter Fair. The identification with Clavier-Übung III is reported in the source tradition and should be treated cautiously.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ffa3d72f-267a-4667-91ae-6128845755e5@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270112-bwv-210a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Christian\, Duke of Saxe-Weissenfels — Leipzig visit
-DESCRIPTION:Christian\, Duke of Saxe-Weissenfels\, visited Leipzig on 12 January 1729\; Bach supplied celebratory music for the occasion. The precise work attribution requires further checking.
+SUMMARY:BWV 210a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nHomage for Christian\, Duke 
+ of Saxe-Weissenfels\, associated with his visit to Leipzig on 12 January 1
+ 729.\n\nCantatas associated with today:\n\nO angenehme Melodei\, BWV 210a.
+ \n\nThis is the BETA version of this calendar. If you see errors or inaccu
+ racies\, please let us know at Bach@wtfbach.com\n\nBrought to you by WTF B
+ ach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:7fb674a0-979f-481d-aaa9-c3ebaf2392a0@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270112-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Homage for Christian\, Duke of Saxe-Weissenfels — 
-DESCRIPTION:Cantatas associated with Homage for Christian\\\, Duke of Saxe-Weissenfels: O angenehme Melodei\, BWV 210a.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristian\, Duke of Saxe-Wei
+ ssenfels\, visited Leipzig on 12 January 1729\; Bach supplied celebratory 
+ music for the occasion. The visit is associated with the homage cantata O 
+ angenehme Melodei\, BWV 210a.\n\na testimonial by J.S. Bach dated 12 Janua
+ ry 1748 praising organ builder Heinrich Andreas Cuntzius.\n\nBrought to yo
+ u by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:85d33764-3d08-4623-8709-91cf484778cf@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Organ-builder testimonial — reported
-DESCRIPTION:The January source audit records a testimonial by J.S. Bach dated 12 January 1748 praising organ builder Heinrich Andreas Cuntzius. Provisional pending source verification.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:afc841f6-411f-419c-8290-a0b34c556fca@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270113-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:C.P.E. Bach letter to Forkel
-DESCRIPTION:Carl Philipp Emanuel Bach wrote to Johann Nikolaus Forkel on 13 January 1775 about his father\, J.S. Bach.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nCarl Philipp Emanuel Bach wr
+ ote to Johann Nikolaus Forkel on 13 January 1775 about his father\, J.S. B
+ ach.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:07bdadf7-92d8-4510-b694-04d25c4958b0@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270114-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Bach letter concerning Halle organist position
-DESCRIPTION:On 14 January 1714\, J.S. Bach wrote to Andreas Becker concerning the terms of the organist position at Halle and declined the position.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 14 January 1714\, J.S. Ba
+ ch wrote to Andreas Becker concerning the terms of the organist position a
+ t Halle and declined the position.\n\nJ.S. Bach supplied a testimonial for
+  Johann Christian Weyrauch on 14 January 1730.\n\nThis is the BETA version
+  of this calendar. If you see errors or inaccuracies\, please let us know 
+ at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
 END:VEVENT
-
 BEGIN:VEVENT
-UID:3950c31d-528e-44b4-bad4-d661c7a35fda@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Johann Christian Weyrauch testimonial
-DESCRIPTION:J.S. Bach supplied a testimonial for Johann Christian Weyrauch on 14 January 1730.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:07450928-2356-499b-a384-278d94343d70@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270115-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Leipzig council decision on cantor audition
-DESCRIPTION:On 15 January 1723\, the Leipzig town council decided that J.S. Bach should be admitted to audition for the post of Thomaskantor.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 15 January 1723\, the Lei
+ pzig town council decided that J.S. Bach should be admitted to audition fo
+ r the post of Thomaskantor.\n\nBrought to you by WTF Bach. Subscribe at WT
+ FBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ef37cd1b-680c-4d48-9aa8-2eb1395dd5d4@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270117-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Graupner’s Thomaskantor audition
-DESCRIPTION:Christoph Graupner auditioned for the Leipzig Thomaskantor post on 17 January 1723.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristoph Graupner auditione
+ d for the Leipzig Thomaskantor post on 17 January 1723.\n\nBrought to you 
+ by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ac85b53f-12e3-4796-b4b2-4aacd0962d31@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270119-bwv-155@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Second Sunday after Epiphany (2027)
-DESCRIPTION:Movable liturgical marker. Attach cantatas to this liturgical position separately from exact historical first-performance dates.
+SUMMARY:BWV 155
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEpiphany II.\n\nCantatas ass
+ ociated with today:\n\nMein Gott\, wie lang\, ach lange?\, BWV 155 (first 
+ performed 19 January 1716 in Weimar).\n\nThis is the BETA version of this 
+ calendar. If you see errors or inaccuracies\, please let us know at Bach@w
+ tfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d35607fa-eced-4b2a-a9f0-9ffd18897665@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Septuagesima - Third Sunday before Ash Wednesday — 
-DESCRIPTION:Cantatas associated with Septuagesima - Third Sunday before Ash Wednesday: Nimm\, was dein ist\, und gehe hin\, BWV 144\; Ich hab in Gottes Herz und Sinn\, BWV 92\; Ich bin vergnügt mit meinem Glücke\, BWV 84.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:c1f3f6cb-0ec4-49db-9447-c144277d90ab@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270118-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:Rettenbach legacy memorial service — reported
-DESCRIPTION:A January source audit records an annual memorial service associated with the Rettenbach legacy on 18 January\, for which Bach received a cantor’s payment\; the music identified was Ecce quomodo moritur by Jacob Handl. Provisional pending source verification.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAn annual memorial service a
+ ssociated with the Rettenbach legacy was held on 18 January. Bach received
+  a cantor's payment in connection with the service\; the music identified 
+ in the record is Ecce quomodo moritur by Jacob Handl.\n\nBrought to you by
+  WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:b2ef99f4-f69d-4fd9-977a-7711a346c4aa@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:BWV 155 — first performance
-DESCRIPTION:J.S. Bach’s cantata Mein Gott\, wie lang\, ach lange\, BWV 155\, was first performed on 19 January 1716 in Weimar.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:eedbd01f-da70-4da0-a8f8-45caeab87d45@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270120-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Elisabeth Juliana Friederica Bach — marriage
-DESCRIPTION:J.S. Bach’s daughter Elisabeth Juliana Friederica married Johann Christoph Altnickol on 20 January 1749 in Leipzig.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJ.S. Bach’s daughter Elisa
+ beth Juliana Friederica married Johann Christoph Altnickol on 20 January 1
+ 749 in Leipzig.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d9fea22e-81be-4ae4-b2c7-3ee43aa1ea67@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270121-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Bach’s request to the Saxon elector — rejected
-DESCRIPTION:On 21 January 1726\, the Elector of Saxony rejected J.S. Bach’s request to expand his responsibilities as music director of the University of Leipzig.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 21 January 1726\, the Ele
+ ctor of Saxony rejected J.S. Bach’s request to expand his responsibiliti
+ es as music director of the University of Leipzig.\n\nThis is the BETA ver
+ sion of this calendar. If you see errors or inaccuracies\, please let us k
+ now at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBac
+ h.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:67e07c0a-e574-45d9-93d5-e0d5bb72271d@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270122-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:Clavier-Büchlein for Wilhelm Friedemann Bach
-DESCRIPTION:J.S. Bach began the Clavier-Büchlein für Wilhelm Friedemann Bach at Köthen on 22 January 1720.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJ.S. Bach began the Clavier-
+ Büchlein für Wilhelm Friedemann Bach at Köthen on 22 January 1720.\n\nB
+ rought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1bba953d-8e79-44e1-8d15-3242c134bfe8@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:BWV 73 — first performance
-DESCRIPTION:J.S. Bach’s cantata Herr\, wie du willt\, so schick’s mit mir\, BWV 73\, was first performed on 23 January 1724 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:6af05ab3-4586-442e-a2e1-f77dce16b3c8@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270117-bwvs-144-92-84@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Sexagesima - Second Sunday before Ash Wednesday — 
-DESCRIPTION:Cantatas associated with Sexagesima - Second Sunday before Ash Wednesday: Gleichwie der Regen und Schnee vom Himmel fällt\, BWV 18\; Leichtgesinnte Flattergeister\, BWV 181\; Erhalt uns\, Herr\, bei deinem Wort\, BWV 126.
+SUMMARY:BWVs 73, 111, 72, 156, 144, 92, 84
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEpiphany III.\n\nCantatas as
+ sociated with today:\n\nHerr\, wie du willt\, so schicks mit mir\, BWV 73 
+ (first performed 23 January 1724)\;\nWas mein Gott will\, das g'scheh allz
+ eit\, BWV 111 (first performed 21 January 1725)\;\nAlles nur nach Gottes W
+ illen\, BWV 72 (first performed 27 January 1726)\;\nIch steh mit einem Fu
+ ß im Grabe\, BWV 156 (first performed 23 January 1729).\n\nSeptuagesima.\
+ n\nCantatas associated with today:\n\nNimm\, was dein ist\, und gehe hin\,
+  BWV 144\;\nIch hab in Gottes Herz und Sinn\, BWV 92\;\nIch bin vergnügt 
+ mit meinem Glücke\, BWV 84.\n\nBrought to you by WTF Bach. Subscribe at W
+ TFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:a2f99c79-c5c4-4970-ba3e-481765474b28@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Third Sunday after Epiphany (2027)
-DESCRIPTION:Movable liturgical marker. Attach cantatas to this liturgical position separately from exact historical first-performance dates.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:0f0a5d1c-37fd-43f1-a0d2-44ba4b153e2f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270126-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Walther’s chorale variations — reported letter
-DESCRIPTION:On 26 January 1736\, Johann Gottfried Walther wrote that J.S. Bach had examined and recommended Walther’s chorale variations to the Leipzig engraver Johann Krügner. Provisional pending source verification.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 26 January 1736\, Johann 
+ Gottfried Walther wrote that J.S. Bach had examined and recommended Walthe
+ r’s chorale variations to the Leipzig engraver Johann Krügner.\n\nThis 
+ is the BETA version of this calendar. If you see errors or inaccuracies\, 
+ please let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subs
+ cribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:b54d6bab-17cf-48c7-9674-3d6fd9c218be@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:BWV 72 — first performance
-DESCRIPTION:J.S. Bach’s cantata Alles nur nach Gottes Willen\, BWV 72\, was first performed on 27 January 1726 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:3d48a504-1443-49db-9fda-f0f054e64450@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270128-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:BWV 92 — first performance
-DESCRIPTION:J.S. Bach’s cantata Ich hab in Gottes Herz und Sinn\, BWV 92\, was first performed on 28 January 1725 in Leipzig.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 28 January 1741\, Johann 
+ Elias Bach wrote to Johann Wilhelm Koch about lending or copying music by 
+ J.S. Bach\, including a bass solo and canons.\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:c956a954-8b41-4652-b8db-4b9e14eb7533@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Johann Elias Bach letter about music copies
-DESCRIPTION:On 28 January 1741\, Johann Elias Bach wrote to Johann Wilhelm Koch about lending or copying music by J.S. Bach\, including a bass solo and canons. Provisional pending source verification.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:22a2d1fc-511b-48d9-8bc4-644075a039a8@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:BWV 14 — first performance
-DESCRIPTION:J.S. Bach’s cantata Wär Gott nicht mit uns diese Zeit\, BWV 14\, was first performed on 30 January 1735 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:db999b66-a368-478a-abc9-39402a20fb8e@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:BWV 81 — first performance
-DESCRIPTION:J.S. Bach’s cantata Jesus schläft\, was soll ich hoffen?\, BWV 81\, was first performed on 30 January 1724 in Leipzig.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:083c1e21-7a24-4fc6-ba3b-3a5123478ff6@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270124-bwvs-18-181-126@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Fourth Sunday after Epiphany (2027)
-DESCRIPTION:Movable liturgical marker. Attach cantatas to this liturgical position separately from exact historical first-performance dates.
+SUMMARY:BWVs 18, 181, 126
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nSexagesima.\n\nSexagesima - 
+ Second Sunday before Ash Wednesday.\n\nCantatas associated with today:\n\n
+ Gleichwie der Regen und Schnee vom Himmel fällt\, BWV 18\;\nLeichtgesinnt
+ e Flattergeister\, BWV 181\;\nErhalt uns\, Herr\, bei deinem Wort\, BWV 12
+ 6.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:f9825db3-2f17-4d7b-8742-4a735e8a6d57@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270202-bwvs-161-83-125-82-157-158@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Candlemas — 
-DESCRIPTION:Cantatas associated with Candlemas: Komm\, du süße Todesstunde\, BWV 161\; Erfreute Zeit im neuen Bunde\, BWV 83\; Mit Fried und Freud ich fahr dahin\, BWV 125\; Ich habe genug\, BWV 82\; Ich lasse dich nicht\, du segnest mich denn\, BWV 157\; Der Friede sei mit dir\, BWV 158.
+SUMMARY:BWVs 83, 125, 82
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nCandlemas.\n\nCandlemas.\n\n
+ Cantatas associated with today:\n\nErfreute Zeit im neuen Bunde\, BWV 83\;
+ \nMit Fried und Freud ich fahr dahin\, BWV 125\;\nIch habe genug\, BWV 82.
+ \n\n\n\n\n\nBWV 161 is primarily associated with the 16th Sunday after Tri
+ nity\; a later Candlemas use has been proposed\, but is uncertain. BWV 200
+  survives only as a fragmentary aria\; its possible Purification associati
+ on is inferred from its Nunc dimittis text.\n\nThis is the BETA version of
+  this calendar. If you see errors or inaccuracies\, please let us know at 
+ Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ef32ead7-3e98-4426-a53a-fd733154a31f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270204-bwv-71@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Inauguration of Mühlhausen town council — 
-DESCRIPTION:Bach performed Gott ist mein König\, BWV 71\, for the Mühlhausen town council inauguration in 1708 at the Marienkirche in Mühlhausen.
+SUMMARY:BWV 71
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Gott ist mein
+  König\, BWV 71\, for the Mühlhausen town council inauguration in 1708 a
+ t the Marienkirche in Mühlhausen.\n\nBrought to you by WTF Bach. Subscrib
+ e at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:116d52e0-85bc-460e-be4b-9fc48377edd7@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270206-bwv-157@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Funeral service for Johann Christoph von Ponickau — 
-DESCRIPTION:Bach performed Ich lasse dich nicht\, du segnest mich denn\, BWV 157\, for the funeral of Johann Christoph von Ponickau in 1727.
+SUMMARY:BWV 157
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Ich lasse dic
+ h nicht\, du segnest mich denn\, BWV 157\, for the funeral of Johann Chris
+ toph von Ponickau in 1727.\n\nBrought to you by WTF Bach. Subscribe at WTF
+ Bach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:58d585d4-b85f-4a8c-83f5-0bc69e3370de@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270207-bwvs-22-23-127-159@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:Quinquagesima or Estomihi - Sunday before Ash Wednesday — 
-DESCRIPTION:Cantatas associated with Quinquagesima or Estomihi - Sunday before Ash Wednesday: Jesus nahm zu sich die Zwölfe\, BWV 22\; Du wahrer Gott und Davids Sohn\, BWV 23\; Herr Jesu Christ\, wahr' Mensch und Gott\, BWV 127\; Sehet\, wir gehn hinauf gen Jerusalem\, BWV 159.
+SUMMARY:BWVs 22, 23, 127, 159
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nQuinquagesima or Estomihi - 
+ Sunday before Ash Wednesday.\n\nCantatas associated with today:\n\nJesus n
+ ahm zu sich die Zwölfe\, BWV 22\;\nDu wahrer Gott und Davids Sohn\, BWV 2
+ 3\;\nHerr Jesu Christ\, wahr' Mensch und Gott\, BWV 127\;\nSehet\, wir geh
+ n hinauf gen Jerusalem\, BWV 159.\n\nThis is the BETA version of this cale
+ ndar. If you see errors or inaccuracies\, please let us know at Bach@wtfba
+ ch.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:baf1cd53-c46c-46a1-a847-918aca36c6ad@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:1st Sunday of Lent or Invocabit — 
-DESCRIPTION:Cantatas associated with 1st Sunday of Lent or Invocabit: Gottes Zeit ist die allerbeste Zeit\, BWV 106\; Dem Gerechten muß das Licht\, BWV 195\; Was Gott tut\, das ist wohlgetan\, BWV 100.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:116418a7-51e4-4288-a51d-c3a49b7a2d96@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270219-bwv-205a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:Coronation of August III as King of Poland — 
-DESCRIPTION:Bach performed Blast Lärmen\, ihr Feinde\, BWV 205a\, for the coronation of August III as King of Poland in 1734.
+SUMMARY:BWV 205a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Blast Lärmen
+ \, ihr Feinde\, BWV 205a\, for the coronation of August III as King of Pol
+ and in 1734.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:47197405-cb26-44bf-a35f-17182e0eb00a@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:2nd Sunday of Lent or Reminiscere — 
-DESCRIPTION:Cantatas associated with 2nd Sunday of Lent or Reminiscere: Nach dir\, Herr\, verlanget mich\, BWV 150\; O ewiges Feuer\, o Ursprung der Liebe\, BWV 34a\; Sei Lob und Ehr dem höchsten Gut\, BWV 117.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:9675fc7f-84f9-4aa8-8c6c-885d15ebe45e@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270223-bwvs-208-249a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:Birthday of Christian\, Duke of Saxe-Weissenfels — 
-DESCRIPTION:Cantatas associated with Birthday of Christian\\\, Duke of Saxe-Weissenfels: Was mir behagt\, ist nur die muntre Jagd!\, BWV 208\; Entfliehet\, verschwindet\, entweichet\, ihr Sorgen\, BWV 249a.
+SUMMARY:BWVs 208, 249a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBirthday of Christian\, Duke
+  of Saxe-Weissenfels.\n\nCantatas associated with today:\n\nWas mir behagt
+ \, ist nur die muntre Jagd!\, BWV 208\;\nEntfliehet\, verschwindet\, entwe
+ ichet\, ihr Sorgen\, BWV 249a.\n\nBrought to you by WTF Bach. Subscribe at
+  WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:5ac85445-f1d1-4eaa-94f9-0a6ebcbb9e9b@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270228-bwvs-54-80a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:3rd Sunday of Lent or Oculi — 
-DESCRIPTION:Cantatas associated with 3rd Sunday of Lent or Oculi: Widerstehe doch der Sünde\, BWV 54\; Alles\, was von Gott geboren\, BWV 80a.
+SUMMARY:BWVs 54, 80a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n3rd Sunday of Lent or Oculi.
+ \n\nCantatas associated with today:\n\nWiderstehe doch der Sünde\, BWV 54
+ \;\nAlles\, was von Gott geboren\, BWV 80a.\n\nThis is the BETA version of
+  this calendar. If you see errors or inaccuracies\, please let us know at 
+ Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:a7556b08-caf2-478c-97f5-1abeaf55afed@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:4th Sunday of Lent or Laetare — 
-DESCRIPTION:Cantatas associated with 4th Sunday of Lent or Laetare: Aus der Tiefen rufe ich\, Herr\, zu dir\, BWV 131\; Nun danket alle Gott\, BWV 192\; O Jesu Christ\, meins Lebens Licht\, BWV 118.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:4c1f53ec-6db4-4d2c-9cfd-c3cfe1b5be75@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270311-bwv-244@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Mendelssohn's performance of the Matthaeus Passion — 
-DESCRIPTION:Felix Mendelssohn conducted a revival performance of Bach's St. Matthew Passion\, BWV 244\, in Berlin in 1829.
+SUMMARY:BWV 244
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nFelix Mendelssohn conducted 
+ a revival performance of Bach's St. Matthew Passion\, BWV 244\, in Berlin 
+ in 1829.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:8a3759bd-1ae4-4aa9-98ab-5a21912e6a9e@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:5th Sunday of Lent or Judica — 
-DESCRIPTION:Cantatas associated with 5th Sunday of Lent or Judica: In allen meinen Taten\, BWV 97\; Bekennen will ich seinen Namen\, BWV 200.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:2b142db2-43e3-4809-82f9-c58927c45da4@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270321-bwvs-182-245-1@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Bach's birthday Julian calendar — 
-DESCRIPTION:J.S. Bach was born on this date in 1685 (Julian calendar).
+SUMMARY:BWV 182
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nPalm Sunday or Palmarum.\n\n
+ Cantatas associated with today:\n\nHimmelskönig\, sei willkommen\, BWV 18
+ 2.\n\n\n\n\n\nIn 1714 Palm Sunday coincided with the Annunciation\; BWV 18
+ 2 is associated with both occasions.\n\nBrought to you by WTF Bach. Subscr
+ ibe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d6d2c1d2-c7f5-42bc-8bb1-176264c97ad2@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270321-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Palm Sunday or Palmarum — 
-DESCRIPTION:Cantatas associated with Palm Sunday or Palmarum: Himmelskönig\, sei willkommen\, BWV 182\; Passio secundum Joannem\, BWV 245\; Wie schön leuchtet der Morgenstern\, BWV 1.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Sebastian Bach was bo
+ rn on 21 March 1685 according to the Julian calendar then in use in Saxony
+ . This calendar follows the historical Julian date for his birthday annive
+ rsary.\n\nThis is the BETA version of this calendar. If you see errors or 
+ inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to you by
+  WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:8cb04129-40db-4912-812a-816d27110466@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270324-bwv-244a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Funeral of Prince Leopold of Anhalt-Köthen — 
-DESCRIPTION:Bach's funeral cantata Klagt\, Kinder\, klagt es aller Welt\, BWV 244a\, was performed for Prince Leopold of Anhalt-Köthen in 1729.
+SUMMARY:BWV 244a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach's funeral cantata Klagt
+ \, Kinder\, klagt es aller Welt\, BWV 244a\, was performed for Prince Leop
+ old of Anhalt-Köthen in 1729.\n\nBrought to you by WTF Bach. Subscribe at
+  WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:5bfc73b2-22ca-4cc1-ae9a-6d6f0f9058d8@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270325-bwvs-182-1@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-SUMMARY:Annunciation — 
-DESCRIPTION:Cantatas associated with Annunciation: Himmelskönig\, sei willkommen\, BWV 182\; Wie schön leuchtet der Morgenstern\, BWV 1.
+SUMMARY:BWV 1
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAnnunciation.\n\nAnnunciatio
+ n.\n\nCantatas associated with today:\n\nWie schön leuchtet der Morgenste
+ rn\, BWV 1.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:9892dfe5-a619-4a6f-86f4-df45739bbc6f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270326-bwv-244@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:Good Friday or Passionis Domini — 
-DESCRIPTION:Cantatas associated with Good Friday or Passionis Domini: Passio secundum Matthaeum\, BWV 244.
+SUMMARY:BWVs 244, 245, 247
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGood Friday.\n\nGood Friday 
+ or Passionis Domini.\n\nWorks associated with today:\n\nPassio secundum Ma
+ tthaeum\, BWV 244\;\nPassio secundum Joannem\, BWV 245\;\nPassio secundum 
+ Markum\, BWV 247 (lost\; its attribution and performance history are less 
+ certain).\n\nThis is the BETA version of this calendar. If you see errors 
+ or inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to you
+  by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:8a27b26d-4872-4e57-83b8-e9b4fd2e6d17@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-SUMMARY:Holy Saturday or Sabbatum Sanctum — 
-DESCRIPTION:Cantatas associated with Holy Saturday or Sabbatum Sanctum: Singet dem Herrn ein neues Lied\, BWV 225\; Der Geist hilft unser Schwachheit auf\, BWV 226\; Jesu\, meine Freude\, BWV 227\; Fürchte dich nicht\, BWV 228\; Komm\, Jesu\, komm\, BWV 229\; Lobet den Herrn\, BWV 230\; Ich lasse dich nicht\, BWV 1165\; Passio secundum Markum\, BWV 247.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:c49831b3-3a0a-4a66-8a2a-f047c1629dcb@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270328-bwvs-4-31-249@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:Easter — 
-DESCRIPTION:Cantatas associated with Easter: Christ lag in Todes Banden\, BWV 4\; Der Himmel lacht! Die Erde jubilieret\, BWV 31\; Oster-Oratorium\, BWV 249.
+SUMMARY:BWVs 4, 31, 249
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEaster.\n\nCantatas associat
+ ed with today:\n\nChrist lag in Todes Banden\, BWV 4\;\nDer Himmel lacht! 
+ Die Erde jubilieret\, BWV 31\;\nOster-Oratorium\, BWV 249.\n\nBrought to y
+ ou by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:69597003-34a6-4183-905b-304facb4a0b1@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270329-bwvs-66-6@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:Easter Monday — 
-DESCRIPTION:Cantatas associated with Easter Monday: Erfreut euch\, ihr Herzen\, BWV 66\; Bleib bei uns\, denn es will Abend werden\, BWV 6.
+SUMMARY:BWVs 66, 6
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEaster Monday.\n\nCantatas a
+ ssociated with today:\n\nErfreut euch\, ihr Herzen\, BWV 66\;\nBleib bei u
+ ns\, denn es will Abend werden\, BWV 6.\n\nBrought to you by WTF Bach. Sub
+ scribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:dfefd88f-2ea2-4626-b0ee-c236fcd7bad8@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270330-bwvs-134-145-158@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-SUMMARY:Easter Tuesday — 
-DESCRIPTION:Cantatas associated with Easter Tuesday: Ein Herz\, das seinen Jesum lebend weiß\, BWV 134\; Ich lebe\, mein Herze\, zu deinem Ergötzen\, BWV 145\; Der Friede sei mit dir\, BWV 158.
+SUMMARY:BWVs 134, 145, 158
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nEaster Tuesday.\n\nCantatas 
+ associated with today:\n\nEin Herz\, das seinen Jesum lebend weiß\, BWV 1
+ 34\;\nIch lebe\, mein Herze\, zu deinem Ergötzen\, BWV 145\;\nDer Friede 
+ sei mit dir\, BWV 158.\n\nThis is the BETA version of this calendar. If yo
+ u see errors or inaccuracies\, please let us know at Bach@wtfbach.com\n\nB
+ rought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:3d413363-2781-4e11-b610-af4da297829b@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:Bach's birthday Gregorian calendar — 
-DESCRIPTION:The source's Gregorian-calendar birthday entry for J.S. Bach is 31 March 1685.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:7287420a-229a-4f24-a6d5-66bec813211d@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270404-bwvs-67-42@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:1st Sunday after Easter or Quasimodogeniti — 
-DESCRIPTION:Cantatas associated with 1st Sunday after Easter or Quasimodogeniti: Halt im Gedächtnis Jesum Christ\, BWV 67\; Am Abend aber desselbigen Sabbats\, BWV 42.
+SUMMARY:BWVs 67, 42
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n1st Sunday after Easter or Q
+ uasimodogeniti.\n\nCantatas associated with today:\n\nHalt im Gedächtnis 
+ Jesum Christ\, BWV 67\;\nAm Abend aber desselbigen Sabbats\, BWV 42.\n\nBr
+ ought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ddcc17a5-142f-4bf8-90e2-ba148902ddf6@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270411-bwvs-104-85-112@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:2nd Sunday after Easter or Misericordia Domini — 
-DESCRIPTION:Cantatas associated with 2nd Sunday after Easter or Misericordia Domini: Du Hirte Israel\, höre\, BWV 104\; Ich bin ein guter Hirt\, BWV 85\; Der Herr ist mein getreuer Hirt\, BWV 112.
+SUMMARY:BWVs 104, 85, 112
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n2nd Sunday after Easter or M
+ isericordia Domini.\n\nCantatas associated with today:\n\nDu Hirte Israel\
+ , höre\, BWV 104\;\nIch bin ein guter Hirt\, BWV 85\;\nDer Herr ist mein 
+ getreuer Hirt\, BWV 112.\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1713915a-443d-47bb-9fb1-0ca92a8f3ddf@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270418-bwvs-12-103-146@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:3rd Sunday after Easter or Jubilate — 
-DESCRIPTION:Cantatas associated with 3rd Sunday after Easter or Jubilate: Weinen\, Klagen\, Sorgen\, Zagen\, BWV 12\; Ihr werdet weinen und heulen\, BWV 103\; Wir müssen durch viel Trübsal\, BWV 146.
+SUMMARY:BWVs 12, 103, 146
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n3rd Sunday after Easter or J
+ ubilate.\n\nCantatas associated with today:\n\nWeinen\, Klagen\, Sorgen\, 
+ Zagen\, BWV 12\;\nIhr werdet weinen und heulen\, BWV 103\;\nWir müssen du
+ rch viel Trübsal\, BWV 146.\n\nThis is the BETA version of this calendar.
+  If you see errors or inaccuracies\, please let us know at Bach@wtfbach.co
+ m\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:7722d94e-e378-4208-a34a-11dfdca4540e@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270425-bwvs-166-108@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:4th Sunday after Easter or Cantate — 
-DESCRIPTION:Cantatas associated with 4th Sunday after Easter or Cantate: Wo gehest du hin?\, BWV 166\; Es ist euch gut\, daß ich hingehe\, BWV 108.
+SUMMARY:BWVs 166, 108
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n4th Sunday after Easter or C
+ antate.\n\nCantatas associated with today:\n\nWo gehest du hin?\, BWV 166\
+ ;\nEs ist euch gut\, daß ich hingehe\, BWV 108.\n\nBrought to you by WTF 
+ Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:e7dfe73a-2857-4e2d-9906-943f806b651f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270502-bwvs-86-87@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:5th Sunday after Easter or Rogate — 
-DESCRIPTION:Cantatas associated with 5th Sunday after Easter or Rogate: Wahrlich\, wahrlich\, ich sage euch\, BWV 86\; Bisher habt ihr nichts gebeten in meinem Namen\, BWV 87.
+SUMMARY:BWVs 86, 87
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n5th Sunday after Easter or R
+ ogate.\n\nCantatas associated with today:\n\nWahrlich\, wahrlich\, ich sag
+ e euch\, BWV 86\;\nBisher habt ihr nichts gebeten in meinem Namen\, BWV 87
+ .\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:477a04d7-a328-45f2-bc03-bd6175342414@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270506-bwvs-37-128-43-11@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
-SUMMARY:Ascension Day — 
-DESCRIPTION:Cantatas associated with Ascension Day: Wer da gläubet und getauft wird\, BWV 37\; Auf Christi Himmelfahrt allein\, BWV 128\; Gott fähret auf mit Jauchzen\, BWV 43\; Lobet Gott in seinen Reichen\, BWV 11.
+SUMMARY:BWVs 37, 128, 43, 11
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAscension Day.\n\nCantatas a
+ ssociated with today:\n\nWer da gläubet und getauft wird\, BWV 37\;\nAuf 
+ Christi Himmelfahrt allein\, BWV 128\;\nGott fähret auf mit Jauchzen\, BW
+ V 43\;\nLobet Gott in seinen Reichen\, BWV 11.\n\nThis is the BETA version
+  of this calendar. If you see errors or inaccuracies\, please let us know 
+ at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
 END:VEVENT
-
 BEGIN:VEVENT
-UID:f78bebd5-f5b2-4f7d-8b8e-04dc13235ee6@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270509-bwvs-44-183@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:1st Sunday after Ascension Day or Exaudi — 
-DESCRIPTION:Cantatas associated with 1st Sunday after Ascension Day or Exaudi: Sie werden euch in den Bann tun\, BWV 44\; Sie werden euch in den Bann tun\, BWV 183.
+SUMMARY:BWVs 44, 183
+DESCRIPTION:Today in the Life of J.S. Bach!\n\n1st Sunday after Ascension D
+ ay or Exaudi.\n\nCantatas associated with today:\n\nSie werden euch in den
+  Bann tun\, BWV 44\;\nSie werden euch in den Bann tun\, BWV 183.\n\nBrough
+ t to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:6e3705e2-8365-46a7-8da1-67aee3899705@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270516-bwvs-172-59-74-34@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:Pentecost or Whit Sunday — 
-DESCRIPTION:Cantatas associated with Pentecost or Whit Sunday: Erschallet\, ihr Lieder\, erklinget\, ihr Saiten!\, BWV 172\; Wer mich liebet\, der wird mein Wort halten\, BWV 59\; Wer mich liebet\, der wird mein Wort halten\, BWV 74\; O ewiges Feuer\, o Ursprung der Liebe\, BWV 34.
+SUMMARY:BWVs 172, 59, 74, 34
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nPentecost or Whit Sunday.\n\
+ nCantatas associated with today:\n\nErschallet\, ihr Lieder\, erklinget\, 
+ ihr Saiten!\, BWV 172\;\nWer mich liebet\, der wird mein Wort halten\, BWV
+  59\;\nWer mich liebet\, der wird mein Wort halten\, BWV 74\;\nO ewiges Fe
+ uer\, o Ursprung der Liebe\, BWV 34.\n\nBrought to you by WTF Bach. Subscr
+ ibe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:007328c7-ecc7-4be9-964f-135d57bb6b74@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270517-bwvs-173-68-174@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
-SUMMARY:Whit Monday — 
-DESCRIPTION:Cantatas associated with Whit Monday: Erhöhtes Fleisch und Blut\, BWV 173\; Also hat Gott die Welt geliebt\, BWV 68\; Ich liebe den Höchsten von ganzem Gemüte\, BWV 174.
+SUMMARY:BWVs 173, 68, 174
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nWhit Monday.\n\nCantatas ass
+ ociated with today:\n\nErhöhtes Fleisch und Blut\, BWV 173\;\nAlso hat Go
+ tt die Welt geliebt\, BWV 68\;\nIch liebe den Höchsten von ganzem Gemüte
+ \, BWV 174.\n\nThis is the BETA version of this calendar. If you see error
+ s or inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to y
+ ou by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d0897d23-6a89-43b8-a6ac-d5039e8179a8@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270518-bwvs-184-175@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Whit Tuesday — 
-DESCRIPTION:Cantatas associated with Whit Tuesday: Erwünschtes Freudenlicht\, BWV 184\; Er rufet seinen Schafen mit Namen\, BWV 175.
+SUMMARY:BWVs 184, 175
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nWhit Tuesday.\n\nCantatas as
+ sociated with today:\n\nErwünschtes Freudenlicht\, BWV 184\;\nEr rufet se
+ inen Schafen mit Namen\, BWV 175.\n\nBrought to you by WTF Bach. Subscribe
+  at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:4cf36891-9e88-4d10-b647-18c2bb67f3a6@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270523-bwvs-165-194-176-129@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:First Sunday after Pentecost or Trinitatis — 
-DESCRIPTION:Cantatas associated with First Sunday after Pentecost or Trinitatis: O heilges Geist- und Wasserbad\, BWV 165\; Höchsterwünschtes Freudenfest\, BWV 194\; Es ist ein trotzig und verzagt Ding\, BWV 176\; Gelobet sei der Herr\, mein Gott\, BWV 129.
+SUMMARY:BWVs 165, 194, 176, 129
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nFirst Sunday after Pentecost
+  or Trinitatis.\n\nCantatas associated with today:\n\nO heilges Geist- und
+  Wasserbad\, BWV 165\;\nHöchsterwünschtes Freudenfest\, BWV 194\;\nEs is
+ t ein trotzig und verzagt Ding\, BWV 176\;\nGelobet sei der Herr\, mein Go
+ tt\, BWV 129.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1309f6d9-a2c5-4932-80eb-eb2bd69e4128@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270530-bwvs-75-20-39@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:Trinitatis I or 1st Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis I or 1st Sunday after Trinitatis: Die Elenden sollen essen\, BWV 75\; O Ewigkeit\, du Donnerwort\, BWV 20\; Brich dem Hungrigen dein Brot\, BWV 39.
+SUMMARY:BWVs 75, 20, 39
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis I or 1st Sunday a
+ fter Trinitatis.\n\nCantatas associated with today:\n\nDie Elenden sollen 
+ essen\, BWV 75\;\nO Ewigkeit\, du Donnerwort\, BWV 20\;\nBrich dem Hungrig
+ en dein Brot\, BWV 39.\n\nThis is the BETA version of this calendar. If yo
+ u see errors or inaccuracies\, please let us know at Bach@wtfbach.com\n\nB
+ rought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:36355e56-5eac-4d23-a74d-965e7e6c0251@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270605-bwv-196@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-SUMMARY:Marriage of Johann Lorenz Stauber — 
-DESCRIPTION:Bach performed Der Herr denket an uns\, BWV 196\, for the marriage of Johann Lorenz Stauber in 1708.
+SUMMARY:BWV 196
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Der Herr denk
+ et an uns\, BWV 196\, for the marriage of Johann Lorenz Stauber in 1708.\n
+ \nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:f8f93b33-3242-4ed7-92c1-7d7fe0db70dd@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270606-bwvs-76-2@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
-SUMMARY:Trinitatis II or 2nd Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis II or 2nd Sunday after Trinitatis: Die Himmel erzählen die Ehre Gottes\, BWV 76\; Ach Gott\, vom Himmel sieh darein\, BWV 2.
+SUMMARY:BWVs 76, 2
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis II or 2nd Sunday 
+ after Trinitatis.\n\nCantatas associated with today:\n\nDie Himmel erzähl
+ en die Ehre Gottes\, BWV 76\;\nAch Gott\, vom Himmel sieh darein\, BWV 2.\
+ n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:b51b6478-84fb-45f6-bd70-31a712a84830@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270613-bwvs-21-135@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
-SUMMARY:Trinitatis III or 3rd Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis III or 3rd Sunday after Trinitatis: Ich hatte viel Bekümmernis\, BWV 21\; Ach Herr\, mich armen Sünder\, BWV 135.
+SUMMARY:BWVs 21, 135
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis III or 3rd Sunday
+  after Trinitatis.\n\nCantatas associated with today:\n\nIch hatte viel Be
+ kümmernis\, BWV 21\;\nAch Herr\, mich armen Sünder\, BWV 135.\n\nThis is
+  the BETA version of this calendar. If you see errors or inaccuracies\, pl
+ ease let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscr
+ ibe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:9e1f61ae-bf5d-45f3-bc51-b6084e814c5a@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270620-bwvs-185-24-177@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
-SUMMARY:Trinitatis IV or 4th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis IV or 4th Sunday after Trinitatis: Barmherziges Herze der ewigen Liebe\, BWV 185\; Ein ungefärbt Gemüte\, BWV 24\; Ich ruf zu dir\, Herr Jesu Christ\, BWV 177.
+SUMMARY:BWVs 185, 24, 177
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis IV or 4th Sunday 
+ after Trinitatis.\n\nCantatas associated with today:\n\nBarmherziges Herze
+  der ewigen Liebe\, BWV 185\;\nEin ungefärbt Gemüte\, BWV 24\;\nIch ruf 
+ zu dir\, Herr Jesu Christ\, BWV 177.\n\nBrought to you by WTF Bach. Subscr
+ ibe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:bccfa98b-3790-4f26-a766-7b5cac4dd05d@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270624-bwvs-167-7-30@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
-SUMMARY:Nativity of Saint John the Baptist — 
-DESCRIPTION:Cantatas associated with Nativity of Saint John the Baptist: Ihr Menschen\, rühmet Gottes Liebe\, BWV 167\; Christ unser Herr zum Jordan kam\, BWV 7\; Freue dich\, erlöste Schar\, BWV 30.
+SUMMARY:BWVs 167, 7, 30
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nNativity of Saint John the B
+ aptist.\n\nCantatas associated with today:\n\nIhr Menschen\, rühmet Gotte
+ s Liebe\, BWV 167\;\nChrist unser Herr zum Jordan kam\, BWV 7\;\nFreue dic
+ h\, erlöste Schar\, BWV 30.\n\nBrought to you by WTF Bach. Subscribe at W
+ TFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d3c3d7c5-8535-4ba7-88f7-51a1ac52fef8@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270626-bwvs-120b-190a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
-SUMMARY:200th anniversary of Augsburg Confession — 
-DESCRIPTION:Bach performed Gott\, man lobet dich in der Stille\, BWV 120b\, and Singet dem Herrn ein neues Lied\, BWV 190a\, for the 200th anniversary of the Augsburg Confession in 1730.
+SUMMARY:BWVs 120b, 190a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Gott\, man lo
+ bet dich in der Stille\, BWV 120b\, and Singet dem Herrn ein neues Lied\, 
+ BWV 190a\, for the 200th anniversary of the Augsburg Confession in 1730.\n
+ \nThis is the BETA version of this calendar. If you see errors or inaccura
+ cies\, please let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1b43d0f3-e87e-4eec-85a0-9cbde856e38f@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
-SUMMARY:Trinitatis V or 5th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis V or 5th Sunday after Trinitatis: Wer nur den lieben Gott läßt walten\, BWV 93\; Siehe\, ich will viel Fischer aussenden\, BWV 88\; In allen meinen Taten\, BWV 97.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:5a4af502-6d53-475d-a0e7-b25fb13d6a5a@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270702-bwvs-147-10-243@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
-SUMMARY:Visitation — 
-DESCRIPTION:Cantatas associated with Visitation: Herz und Mund und Tat und Leben\, BWV 147\; Meine Seel erhebt den Herren\, BWV 10\; Magnificat\, BWV 243.
+SUMMARY:BWVs 147, 10, 243
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nVisitation.\n\nCantatas asso
+ ciated with today:\n\nHerz und Mund und Tat und Leben\, BWV 147\;\nMeine S
+ eel erhebt den Herren\, BWV 10\;\nMagnificat\, BWV 243.\n\nBrought to you 
+ by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:9979c0b4-0116-4d8b-944b-bedf153d733a@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270704-bwvs-170-9@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
-SUMMARY:Trinitatis VI or 6th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis VI or 6th Sunday after Trinitatis: Vergnügte Ruh\, beliebte Seelenlust\, BWV 170\; Es ist das Heil uns kommen her\, BWV 9.
+SUMMARY:BWVs 170, 9
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis VI or 6th Sunday 
+ after Trinitatis.\n\nCantatas associated with today:\n\nVergnügte Ruh\, b
+ eliebte Seelenlust\, BWV 170\;\nEs ist das Heil uns kommen her\, BWV 9.\n\
+ nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1085cb68-4c73-4b3b-bece-5e6ff5882630@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
-SUMMARY:Trinitatis VII or 7th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis VII or 7th Sunday after Trinitatis: Widerstehe doch der Sünde\, BWV 54\; Ärgre dich\, o Seele\, nicht\, BWV 186\; Was willst du dich betrüben\, BWV 107\; Es wartet alles auf dich\, BWV 187.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:7988d384-031f-4bf8-887b-69a73b9a9321@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270718-bwvs-136-178-45@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
-SUMMARY:Trinitatis VIII or 8th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis VIII or 8th Sunday after Trinitatis: Erforsche mich\, Gott\, und erfahre mein Herz\, BWV 136\; Wo Gott der Herr nicht bei uns hält\, BWV 178\; Es ist dir gesagt\, Mensch\, was gut ist\, BWV 45.
+SUMMARY:BWVs 136, 178, 45
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis VIII or 8th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nErforsche mich\,
+  Gott\, und erfahre mein Herz\, BWV 136\;\nWo Gott der Herr nicht bei uns 
+ hält\, BWV 178\;\nEs ist dir gesagt\, Mensch\, was gut ist\, BWV 45.\n\nT
+ his is the BETA version of this calendar. If you see errors or inaccuracie
+ s\, please let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. 
+ Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:c9ded976-b8fa-4452-8918-5028250c10d0@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270725-bwvs-105-94-168@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
-SUMMARY:Trinitatis IX or 9th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis IX or 9th Sunday after Trinitatis: Herr\, gehe nicht ins Gericht mit deinem Knecht\, BWV 105\; Was frag ich nach der Welt\, BWV 94\; Tue Rechnung! Donnerwort\, BWV 168.
+SUMMARY:BWVs 105, 94, 168
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis IX or 9th Sunday 
+ after Trinitatis.\n\nCantatas associated with today:\n\nHerr\, gehe nicht 
+ ins Gericht mit deinem Knecht\, BWV 105\;\nWas frag ich nach der Welt\, BW
+ V 94\;\nTue Rechnung! Donnerwort\, BWV 168.\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:cdb90270-9c26-4607-8a6c-90b12b9312bc@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270728-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
-SUMMARY:Anniversary of Bach's death — 
-DESCRIPTION:J.S. Bach died on this date in 1750\; Die Kunst der Fuge\, BWV 1080\, is associated with this calendar day in the source.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Sebastian Bach died i
+ n Leipzig on 28 July 1750. This entry marks the anniversary of his death\,
+  not a first performance of The Art of Fugue.\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:e9b5cea1-d681-4a6b-a784-4344e8bff2db@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270801-bwvs-46-101-102@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
-SUMMARY:Trinitatis X or 10th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis X or 10th Sunday after Trinitatis: Schauet doch und sehet\, ob irgend ein Schmerz sei\, BWV 46\; Nimm von uns\, Herr\, du treuer Gott\, BWV 101\; Herr\, deine Augen sehen nach dem Glauben\, BWV 102.
+SUMMARY:BWVs 46, 101, 102
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis X or 10th Sunday 
+ after Trinitatis.\n\nCantatas associated with today:\n\nSchauet doch und s
+ ehet\, ob irgend ein Schmerz sei\, BWV 46\;\nNimm von uns\, Herr\, du treu
+ er Gott\, BWV 101\;\nHerr\, deine Augen sehen nach dem Glauben\, BWV 102.\
+ n\nThis is the BETA version of this calendar. If you see errors or inaccur
+ acies\, please let us know at Bach@wtfbach.com\n\nBrought to you by WTF Ba
+ ch. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:574fbd23-8cdf-4bcf-beeb-dc7510ee0679@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270803-bwvs-205-207a-208a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
-SUMMARY:Nameday August III and Dr August Friedrich Müller — 
-DESCRIPTION:Bach performed Zerreißet\, zersprenget\, zertrümmert die Gruft\, BWV 205\, in 1725\; Auf\, schmetternde Töne der muntern Trompeten\, BWV 207a\, in 1735\; and Was mir behagt\, ist nur die muntre Jagd!\, BWV 208a\, in 1740.
+SUMMARY:BWVs 205, 207a, 208a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Zerreißet\, 
+ zersprenget\, zertrümmert die Gruft\, BWV 205\, in 1725\;\n\nAuf\, schmet
+ ternde Töne der muntern Trompeten\, BWV 207a\, in 1735\;\n\nand Was mir b
+ ehagt\, ist nur die muntre Jagd!\, BWV 208a\, in 1740.\n\nBrought to you b
+ y WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:1011a86a-a2d3-44e9-9538-64f8cc0cdea2@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270808-bwvs-199-179-113@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
-SUMMARY:Trinitatis XI or 11th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XI or 11th Sunday after Trinitatis: Mein Herze schwimmt im Blut\, BWV 199\; Siehe zu\, daß deine Gottesfurcht nicht Heuchelei sei\, BWV 179\; Herr Jesu Christ\, du höchstes Gut\, BWV 113.
+SUMMARY:BWVs 199, 179, 113
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XI or 11th Sunday
+  after Trinitatis.\n\nCantatas associated with today:\n\nMein Herze schwim
+ mt im Blut\, BWV 199\;\nSiehe zu\, daß deine Gottesfurcht nicht Heuchelei
+  sei\, BWV 179\;\nHerr Jesu Christ\, du höchstes Gut\, BWV 113.\n\nBrough
+ t to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:8ba8d500-5e5c-46e0-a173-febb35c699f1@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270811-bwv-210@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
-SUMMARY:Marriage — 
-DESCRIPTION:Bach performed O holder Tag\, erwünschte Zeit\, BWV 210\, for a wedding in 1746.
+SUMMARY:BWV 210
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed O holder Tag\
+ , erwünschte Zeit\, BWV 210\, for a wedding in 1746.\n\nThis is the BETA 
+ version of this calendar. If you see errors or inaccuracies\, please let u
+ s know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTF
+ Bach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ca723ea1-2b0f-4952-b0b1-b851344b507e@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270815-bwvs-69a-137-35@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
-SUMMARY:Trinitatis XII or 12th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XII or 12th Sunday after Trinitatis: Lobe den Herrn\, meine Seele\, BWV 69a\; Lobe den Herren\, den mächtigen König der Ehren\, BWV 137\; Geist und Seele wird verwirret\, BWV 35.
+SUMMARY:BWVs 69a, 137, 35
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XII or 12th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nLobe den Herrn\,
+  meine Seele\, BWV 69a\;\nLobe den Herren\, den mächtigen König der Ehre
+ n\, BWV 137\;\nGeist und Seele wird verwirret\, BWV 35.\n\nBrought to you 
+ by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:0fc0998b-a672-47f2-b780-4ae3a5dafb33@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270822-bwvs-77-33-164@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
-SUMMARY:Trinitatis XIII or 13th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XIII or 13th Sunday after Trinitatis: Du sollt Gott\, deinen Herren\, lieben\, BWV 77\; Allein zu dir\, Herr Jesu Christ\, BWV 33\; Ihr\, die ihr euch von Christo nennet\, BWV 164.
+SUMMARY:BWVs 77, 33, 164
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XIII or 13th Sund
+ ay after Trinitatis.\n\nCantatas associated with today:\n\nDu sollt Gott\,
+  deinen Herren\, lieben\, BWV 77\;\nAllein zu dir\, Herr Jesu Christ\, BWV
+  33\;\nIhr\, die ihr euch von Christo nennet\, BWV 164.\n\nBrought to you 
+ by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:e50a7920-4da9-49e9-9602-369b77276abe@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270825-bwv-193@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-SUMMARY:Ratswechsel 1727 — 
-DESCRIPTION:Bach performed Ihr Tore zu Zion\, BWV 193\, for the Leipzig council change in 1727.
+SUMMARY:BWV 193
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Ihr Tore zu Z
+ ion\, BWV 193\, for the Leipzig council change in 1727.\n\nThis is the BET
+ A version of this calendar. If you see errors or inaccuracies\, please let
+  us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at W
+ TFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:19a082e7-72a4-4aa1-b789-c36b18858bf0@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270826-bwv-69@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
-SUMMARY:Ratswechsel 1748 — 
-DESCRIPTION:Bach performed Lobe den Herrn\, meine Seele\, BWV 69\, for the Leipzig council change in 1748.
+SUMMARY:BWV 69
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Lobe den Herr
+ n\, meine Seele\, BWV 69\, for the Leipzig council change in 1748.\n\nBrou
+ ght to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:09210964-dfd0-4e0c-acf0-346ba70984e7@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270827-bwv-29@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
-SUMMARY:Ratswechsel 1731 — 
-DESCRIPTION:Bach performed Wir danken dir\, Gott\, wir danken dir\, BWV 29\, for the Leipzig council change in 1731.
+SUMMARY:BWV 29
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Wir danken di
+ r\, Gott\, wir danken dir\, BWV 29\, for the Leipzig council change in 173
+ 1.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:99838990-012e-4adf-9a3f-26666875c929@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270829-bwvs-120-25-78-17@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
-SUMMARY:Ratswechsel 1742 — 
-DESCRIPTION:Bach performed Gott\, man lobet dich in der Stille\, BWV 120\, for the Leipzig council change in 1742.
+SUMMARY:BWVs 120, 25, 78, 17
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XIV or 14th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nEs ist nichts Ge
+ sundes an meinem Leibe\, BWV 25\;\nJesu\, der du meine Seele\, BWV 78\;\nW
+ er Dank opfert\, der preiset mich\, BWV 17.\n\nAlso associated with this d
+ ate:\n\nGott\, man lobet dich in der Stille\, BWV 120\, performed for a Le
+ ipzig council election.\n\n\n\nBWV 120 is the civic town-council inaugurat
+ ion cantata of 29 August 1742\, not a Trinity XIV cantata.\n\nThis is the 
+ BETA version of this calendar. If you see errors or inaccuracies\, please 
+ let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe a
+ t WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:32ff537f-6bc7-4ad4-b731-ef2bc87cf654@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
-SUMMARY:Trinitatis XIV or 14th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XIV or 14th Sunday after Trinitatis: Es ist nichts Gesundes an meinem Leibe\, BWV 25\; Jesu\, der du meine Seele\, BWV 78\; Wer Dank opfert\, der preiset mich\, BWV 17.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:9bd2fae7-c207-47da-8857-489ff3568544@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270830-bwvs-212-119@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
-SUMMARY:Birthday of Carl Heinrich von Dieskau — 
-DESCRIPTION:Bach performed Mer hahn en neue Oberkeet\, BWV 212\, for the birthday of Carl Heinrich von Dieskau in 1742.
+SUMMARY:BWVs 212, 119
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Mer hahn en n
+ eue Oberkeet\, BWV 212\, for the birthday of Carl Heinrich von Dieskau in 
+ 1742.\n\nBach performed Preise\, Jerusalem\, den Herrn\, BWV 119\, for the
+  Leipzig council change in 1723.\n\nBrought to you by WTF Bach. Subscribe 
+ at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:eb6ac5ad-c14e-4a68-a495-1e88d57fa05c@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
-SUMMARY:Ratswechsel 1723 — 
-DESCRIPTION:Bach performed Preise\, Jerusalem\, den Herrn\, BWV 119\, for the Leipzig council change in 1723.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:70ea2fff-8c1f-4d8c-b727-5c3f34932e46@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270905-bwvs-213-138-99-51@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
-SUMMARY:Birthday crown prince Friedrich Christian von Saksen — 
-DESCRIPTION:Bach performed Laßt uns sorgen\, laßt uns wachen\, BWV 213\, for the birthday of Crown Prince Friedrich Christian of Saxony in 1733.
+SUMMARY:BWVs 213, 138, 99, 51
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XV or 15th Sunday
+  after Trinitatis.\n\nCantatas associated with today:\n\nWarum betrübst d
+ u dich\, mein Herz\, BWV 138\;\nWas Gott tut\, das ist wohlgetan\, BWV 99\
+ ;\nJauchzet Gott in allen Landen\, BWV 51.\n\nAlso associated with this da
+ te:\n\nLaßt uns sorgen\, laßt uns wachen\, BWV 213\, performed for the b
+ irthday of Crown Prince Friedrich Christian.\n\nBrought to you by WTF Bach
+ . Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:c654a46f-01f3-4920-a574-38dc2ffa53dc@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
-SUMMARY:Trinitatis XV or 15th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XV or 15th Sunday after Trinitatis: Warum betrübst du dich\, mein Herz\, BWV 138\; Was Gott tut\, das ist wohlgetan\, BWV 99\; Jauchzet Gott in allen Landen\, BWV 51.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:f1f8ec05-e56b-483b-aca2-db6286249921@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270912-bwvs-161-95-8-27@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
-SUMMARY:Trinitatis XVI or 16th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XVI or 16th Sunday after Trinitatis: Komm\, du süße Todesstunde\, BWV 161\; Christus\, der ist mein Leben\, BWV 95\; Liebster Gott\, wenn werd ich sterben?\, BWV 8\; Wer weiß\, wie nahe mir mein Ende?\, BWV 27.
+SUMMARY:BWVs 161, 95, 8, 27
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XVI or 16th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nKomm\, du süße
+  Todesstunde\, BWV 161\;\nChristus\, der ist mein Leben\, BWV 95\;\nLiebst
+ er Gott\, wenn werd ich sterben?\, BWV 8\;\nWer weiß\, wie nahe mir mein 
+ Ende?\, BWV 27.\n\nThis is the BETA version of this calendar. If you see e
+ rrors or inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought 
+ to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:04388527-7ef0-45bc-8870-d493722916b7@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270919-bwvs-148-114-47@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-SUMMARY:Trinitatis XVII or 17th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XVII or 17th Sunday after Trinitatis: Bringet dem Herrn Ehre seines Namens\, BWV 148\; Ach\, lieben Christen\, seid getrost\, BWV 114\; Wer sich selbst erhöhet\, der soll erniedriget werden\, BWV 47.
+SUMMARY:BWVs 148, 114, 47
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XVII or 17th Sund
+ ay after Trinitatis.\n\nCantatas associated with today:\n\nBringet dem Her
+ rn Ehre seines Namens\, BWV 148\;\nAch\, lieben Christen\, seid getrost\, 
+ BWV 114\;\nWer sich selbst erhöhet\, der soll erniedriget werden\, BWV 47
+ .\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:91e471f4-15ff-4208-b70c-91d101264b26@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270926-bwvs-96-169@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:Trinitatis XVIII or 18th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XVIII or 18th Sunday after Trinitatis: Herr Christ\, der einge Gottessohn\, BWV 96\; Gott soll allein mein Herze haben\, BWV 169.
+SUMMARY:BWVs 96, 169
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XVIII or 18th Sun
+ day after Trinitatis.\n\nCantatas associated with today:\n\nHerr Christ\, 
+ der einge Gottessohn\, BWV 96\;\nGott soll allein mein Herze haben\, BWV 1
+ 69.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:03518467-f797-4afb-aaa7-b74ac82f38af@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270928-bwv-30a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
-SUMMARY:Celebration Johann Christian von Hennicke — 
-DESCRIPTION:Bach performed Angenehmes Wiederau\, BWV 30a\, for the celebration of Johann Christian von Hennicke in 1737.
+SUMMARY:BWV 30a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Angenehmes Wi
+ ederau\, BWV 30a\, for the celebration of Johann Christian von Hennicke in
+  1737.\n\nThis is the BETA version of this calendar. If you see errors or 
+ inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to you by
+  WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:3a181596-2a60-4151-8ff4-20e5fbd03000@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20270929-bwvs-50-130-19-149@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
-SUMMARY:Michaelmas (Feast of Saint Michael and the Archangels) — 
-DESCRIPTION:Cantatas associated with Michaelmas (Feast of Saint Michael and the Archangels): Nun ist das Heil und die Kraft\, BWV 50\; Herr Gott\, dich loben alle wir\, BWV 130\; Es erhub sich ein Streit\, BWV 19\; Man singet mit Freuden vom Sieg\, BWV 149.
+SUMMARY:BWVs 50, 130, 19, 149
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nMichaelmas (Feast of Saint M
+ ichael and the Archangels).\n\nCantatas associated with today:\n\nNun ist 
+ das Heil und die Kraft\, BWV 50\;\nHerr Gott\, dich loben alle wir\, BWV 1
+ 30\;\nEs erhub sich ein Streit\, BWV 19\;\nMan singet mit Freuden vom Sieg
+ \, BWV 149.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:ce63d1d6-168b-4c41-a6b7-c3480b278e38@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271001-bwv-201@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
-SUMMARY:Café Zimmermann season opener 1729 — 
-DESCRIPTION:Bach performed Geschwinde\, ihr wirbelnden Winde\, BWV 201\, at the Café Zimmermann season opener in 1729.
+SUMMARY:BWV 201
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Geschwinde\, 
+ ihr wirbelnden Winde\, BWV 201\, at the Café Zimmermann season opener in 
+ 1729.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:6fc61c7b-8446-4306-879c-1cc45c27297f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271003-bwvs-48-5-56@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
-SUMMARY:Trinitatis XIX or 19th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XIX or 19th Sunday after Trinitatis: Ich elender Mensch\, wer wird mich erlösen\, BWV 48\; Wo soll ich fliehen hin\, BWV 5\; Ich will den Kreuzstab gerne tragen\, BWV 56.
+SUMMARY:BWVs 48, 5, 56
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XIX or 19th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nIch elender Mens
+ ch\, wer wird mich erlösen\, BWV 48\;\nWo soll ich fliehen hin\, BWV 5\;\
+ nIch will den Kreuzstab gerne tragen\, BWV 56.\n\nThis is the BETA version
+  of this calendar. If you see errors or inaccuracies\, please let us know 
+ at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
 END:VEVENT
-
 BEGIN:VEVENT
-UID:e877d5e4-5f0e-46d5-8799-fa82917dad5c@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271005-bwv-215@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
-SUMMARY:Election anniversary of August III as King of Poland — 
-DESCRIPTION:Bach's cantata Preise dein Glücke\, gesegnetes Sachsen\, BWV 215\, was performed for the election anniversary of August III in 1734.
+SUMMARY:BWV 215
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach's cantata Preise dein G
+ lücke\, gesegnetes Sachsen\, BWV 215\, was performed for the election ann
+ iversary of August III in 1734.\n\nBrought to you by WTF Bach. Subscribe a
+ t WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:86418b73-06b5-4479-84e8-26e0d452c7c3@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271007-bwv-206@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
-SUMMARY:Birthday of August III of Poland\, Elector of Saxony — 
-DESCRIPTION:Cantatas associated with Birthday of August III of Poland\\\, Elector of Saxony: Schleicht\, spielende Wellen\, und murmelt gelinde\, BWV 206.
+SUMMARY:BWV 206
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBirthday of August III of Po
+ land\, Elector of Saxony.\n\nCantatas associated with today:\n\nSchleicht\
+ , spielende Wellen\, und murmelt gelinde\, BWV 206.\n\nBrought to you by W
+ TF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:511da090-1af4-411c-8cc8-ec71607d5205@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271010-bwvs-162-180-49@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
-SUMMARY:Trinitatis XX or 20th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XX or 20th Sunday after Trinitatis: Ach! ich sehe\, itzt\, da ich zur Hochzeit gehe\, BWV 162\; Schmücke dich\, o liebe Seele\, BWV 180\; Ich geh und suche mit Verlangen\, BWV 49.
+SUMMARY:BWVs 162, 180, 49
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XX or 20th Sunday
+  after Trinitatis.\n\nCantatas associated with today:\n\nAch! ich sehe\, i
+ tzt\, da ich zur Hochzeit gehe\, BWV 162\;\nSchmücke dich\, o liebe Seele
+ \, BWV 180\;\nIch geh und suche mit Verlangen\, BWV 49.\n\nThis is the BET
+ A version of this calendar. If you see errors or inaccuracies\, please let
+  us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at W
+ TFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:bccdc557-0fb2-4f24-bda3-41575987a547@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271017-bwvs-198-109-38-98-188@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
-SUMMARY:Funeral Queen Christiane Eberhardine — 
-DESCRIPTION:Bach performed Laß\, Fürstin\, laß noch einen Strahl\, BWV 198\, for the funeral of Queen Christiane Eberhardine in 1727.
+SUMMARY:BWVs 198, 109, 38, 98, 188
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXI or 21st Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nIch glaube\, lie
+ ber Herr\, hilf meinem Unglauben\, BWV 109\;\nAus tiefer Not schrei ich zu
+  dir\, BWV 38\;\nWas Gott tut\, das ist wohlgetan\, BWV 98\;\nIch habe mei
+ ne Zuversicht\, BWV 188.\n\nAlso associated with this date:\n\nLass\, Für
+ stin\, lass noch einen Strahl\, BWV 198\, the funeral ode for Electress Ch
+ ristiane Eberhardine\, performed on 17 October 1727.\n\n\n\n\n\nBWV 198 be
+ longs to the funeral of Queen Christiane Eberhardine (1727)\, not to the S
+ unday cantata group.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
 END:VEVENT
-
 BEGIN:VEVENT
-UID:fd4ef73a-84ff-4284-b059-305d8d0ecb46@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271017
-DTEND;VALUE=DATE:20271018
-SUMMARY:Trinitatis XXI or 21st Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXI or 21st Sunday after Trinitatis: Ich glaube\, lieber Herr\, hilf meinem Unglauben\, BWV 109\; Aus tiefer Not schrei ich zu dir\, BWV 38\; Was Gott tut\, das ist wohlgetan\, BWV 98\; Ich habe meine Zuversicht\, BWV 188.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:7922df39-433e-4d7b-bddf-1327365e1aea@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271024-bwvs-89-115-55@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
-SUMMARY:Trinitatis XXII or 22nd Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXII or 22nd Sunday after Trinitatis: Was soll ich aus dir machen\, Ephraim\, BWV 89\; Mache dich\, mein Geist\, bereit\, BWV 115\; Ich armer Mensch\, ich Sündenknecht\, BWV 55.
+SUMMARY:BWVs 89, 115, 55
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXII or 22nd Sund
+ ay after Trinitatis.\n\nCantatas associated with today:\n\nWas soll ich au
+ s dir machen\, Ephraim\, BWV 89\;\nMache dich\, mein Geist\, bereit\, BWV 
+ 115\;\nIch armer Mensch\, ich Sündenknecht\, BWV 55.\n\nBrought to you by
+  WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:79d09729-e989-4876-ba48-09dbbaf639f3@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271031-bwvs-79-129-80-163-139-52@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
-SUMMARY:Reformation day — 
-DESCRIPTION:Cantatas associated with Reformation day: Gott der Herr ist Sonn und Schild\, BWV 79\; Gelobet sei der Herr\, mein Gott\, BWV 129\; Ein feste Burg ist unser Gott\, BWV 80.
+SUMMARY:BWVs 79, 129, 80, 163, 139, 52
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nReformation Day.\n\nCantatas
+  associated with Reformation Day:\n\nGott der Herr ist Sonn und Schild\, B
+ WV 79\;\nGelobet sei der Herr\, mein Gott\, BWV 129\;\nEin feste Burg ist 
+ unser Gott\, BWV 80.\n\n23rd Sunday after Trinity.\n\nCantatas associated 
+ with today:\n\nNur jedem das Seine\, BWV 163\;\nWohl dem\, der sich auf se
+ inen Gott\, BWV 139\;\nFalsche Welt\, dir trau ich nicht\, BWV 52.\n\n\n\n
+ BWV 129 was first performed on Trinity Sunday\, 7 June 1727\; that is dist
+ inct from its later Reformation association.\n\nThis is the BETA version o
+ f this calendar. If you see errors or inaccuracies\, please let us know at
+  Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:66e58828-0ac8-4ac6-a16f-07aa47394a8b@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271031
-DTEND;VALUE=DATE:20271101
-SUMMARY:Trinitatis XXIII or 23rd Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXIII or 23rd Sunday after Trinitatis: Nur jedem das Seine\, BWV 163\; Wohl dem\, der sich auf seinen Gott\, BWV 139\; Falsche Welt\, dir trau ich nicht\, BWV 52.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:0f0fb297-1ebf-40b4-8f37-a09ad78d3a79@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271102-bwv-194@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
-SUMMARY:Consecration of Störmthal church and organ — 
-DESCRIPTION:Bach performed Höchsterwünschtes Freudenfest\, BWV 194\, for the consecration of the Störmthal church and organ in 1723.
+SUMMARY:BWV 194
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Höchsterwün
+ schtes Freudenfest\, BWV 194\, for the consecration of the Störmthal chur
+ ch and organ in 1723.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.
+ com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:edb86f0c-bec5-4049-ab42-a6ec397db417@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271107-bwvs-60-26@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
-SUMMARY:Trinitatis XXIV or 24th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXIV or 24th Sunday after Trinitatis: O Ewigkeit\, du Donnerwort\, BWV 60\; Ach wie flüchtig\, ach wie nichtig\, BWV 26.
+SUMMARY:BWVs 60, 26
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXIV or 24th Sund
+ ay after Trinitatis.\n\nCantatas associated with today:\n\nO Ewigkeit\, du
+  Donnerwort\, BWV 60\;\nAch wie flüchtig\, ach wie nichtig\, BWV 26.\n\nB
+ rought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:4ad1b288-df67-4db1-ab33-680d9e179da7@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271114-bwvs-90-116@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
-SUMMARY:Trinitatis XXV or 25th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXV or 25th Sunday after Trinitatis: Es reißet euch ein schrecklich Ende\, BWV 90\; Du Friedefürst\, Herr Jesu Christ\, BWV 116.
+SUMMARY:BWVs 90, 116
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXV or 25th Sunda
+ y after Trinitatis.\n\nCantatas associated with today:\n\nEs reißet euch 
+ ein schrecklich Ende\, BWV 90\;\nDu Friedefürst\, Herr Jesu Christ\, BWV 
+ 116.\n\nThis is the BETA version of this calendar. If you see errors or in
+ accuracies\, please let us know at Bach@wtfbach.com\n\nBrought to you by W
+ TF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:5457a3bc-deaf-4751-821d-b70f706e3e94@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271121-bwv-70@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271121
 DTEND;VALUE=DATE:20271122
-SUMMARY:Trinitatis XXVI or 26th Sunday after Trinitatis — 
-DESCRIPTION:Cantatas associated with Trinitatis XXVI or 26th Sunday after Trinitatis: Wachet! betet! betet! wachet!\, BWV 70.
+SUMMARY:BWV 70
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXVI or 26th Sund
+ ay after Trinitatis.\n\nCantatas associated with today:\n\nWachet! betet! 
+ betet! wachet!\, BWV 70.\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:2572d15a-7ce7-4bfa-b755-8106ce6f5fce@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271128-bwvs-61-62-36@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
-SUMMARY:Advent I or Levavi — 
-DESCRIPTION:Cantatas associated with Advent I or Levavi: Nun komm\, der Heiden Heiland\, BWV 61\; Nun komm\, der Heiden Heiland\, BWV 62\; Schwingt freudig euch empor\, BWV 36.
+SUMMARY:BWVs 61, 62, 36
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAdvent I or Levavi.\n\nCanta
+ tas associated with today:\n\nNun komm\, der Heiden Heiland\, BWV 61\;\nNu
+ n komm\, der Heiden Heiland\, BWV 62\;\nSchwingt freudig euch empor\, BWV 
+ 36.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:be329772-47d0-437f-96ae-3bbdb749916d@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271130-bwv-36a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
-SUMMARY:Birthday of Princess Charlotte Friederike of Nassau-Siegen — 
-DESCRIPTION:Bach performed Steigt freudig in die Luft\, BWV 36a\, for the birthday of Princess Charlotte Friederike in 1726.
+SUMMARY:BWV 36a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Steigt freudi
+ g in die Luft\, BWV 36a\, for the birthday of Princess Charlotte Friederik
+ e in 1726.\n\nThis is the BETA version of this calendar. If you see errors
+  or inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to yo
+ u by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:a5a2ad74-627b-406e-8860-804bdfaf6b6f@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271203-bwv-202@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
-SUMMARY:Marriage to Anna Magdalena Bach — 
-DESCRIPTION:Bach married Anna Magdalena Wilcke in 1721\; Weichet nur\, betrübte Schatten\, BWV 202\, is associated with this date in the source.
+SUMMARY:BWV 202
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach married Anna Magdalena 
+ Wilcke in 1721\;\n\nWeichet nur\, betrübte Schatten\, BWV 202\, is associ
+ ated with this date in the source.\n\nBrought to you by WTF Bach. Subscrib
+ e at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:acfa5595-d069-4005-a41c-ba9856a5336e@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271205
-DTEND;VALUE=DATE:20271206
-SUMMARY:Advent II or Populus Sion — 
-DESCRIPTION:Cantatas associated with Advent II or Populus Sion: Wachet! betet! betet! wachet!\, BWV 70a\; Wachet auf\, ruft uns die Stimme\, BWV 140.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:0c2c539a-2f69-439a-9d10-36c77ec20d3b@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271208-bwv-214@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
-SUMMARY:Birthday of Maria Josepha\, Queen of Poland and Electress of Saxony — 
-DESCRIPTION:Cantatas associated with Birthday of Maria Josepha\\\, Queen of Poland and Electress of Saxony: Tönet\, ihr Pauken! Erschallet\, Trompeten!\, BWV 214.
+SUMMARY:BWV 214
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBirthday of Maria Josepha\, 
+ Queen of Poland and Electress of Saxony.\n\nCantatas associated with today
+ :\n\nTönet\, ihr Pauken! Erschallet\, Trompeten!\, BWV 214.\n\nBrought to
+  you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:65465c5d-8c30-4984-960f-bc1134a0d8dd@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271210-bwvs-66a-173a@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
-SUMMARY:Birthday of Leopold von Anhalt-Köthen — 
-DESCRIPTION:Bach performed Der Himmel dacht auf Anhalts Ruhm und Glück\, BWV 66a\, in 1718 and Durchlauchtster Leopold\, BWV 173a\, in 1722.
+SUMMARY:BWVs 66a, 173a
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Der Himmel da
+ cht auf Anhalts Ruhm und Glück\, BWV 66a\, in 1718 and Durchlauchtster Le
+ opold\, BWV 173a\, in 1722.\n\nThis is the BETA version of this calendar. 
+ If you see errors or inaccuracies\, please let us know at Bach@wtfbach.com
+ \n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:49607c3a-c414-46da-b549-ac2c38a5d56e@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271211-bwv-207@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
-SUMMARY:Appointment of Gottlieb Kortte as professor to the University of Leipzig — 
-DESCRIPTION:Bach performed Vereinigte Zwietracht der wechselnden Saiten\, BWV 207\, for Gottlieb Kortte's appointment as a professor at Leipzig in 1726.
+SUMMARY:BWV 207
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Vereinigte Zw
+ ietracht der wechselnden Saiten\, BWV 207\, for Gottlieb Kortte's appointm
+ ent as a professor at Leipzig in 1726.\n\nBrought to you by WTF Bach. Subs
+ cribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:d4a8650e-3143-43b3-b890-7605c4bcfa8b@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271212
-DTEND;VALUE=DATE:20271213
-SUMMARY:Advent III or Gaudete — 
-DESCRIPTION:Cantatas associated with Advent III or Gaudete: Ärgre dich\, o Seele\, nicht\, BWV 186a\; Die Freude reget sich\, BWV 36b.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:d89a6240-29f2-44cf-acaa-545bf72b2ce8@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271219
-DTEND;VALUE=DATE:20271220
-SUMMARY:Advent IV or Rorate — 
-DESCRIPTION:Cantatas associated with Advent IV or Rorate: Bereitet die Wege\, bereitet die Bahn!\, BWV 132\; Herz und Mund und Tat und Leben\, BWV 147a.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:f0014872-7330-4741-bb6e-857771e4bced@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271225-bwvs-63-243a-238-91-110-197a-248-191@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
-SUMMARY:Christmas Day — 
-DESCRIPTION:Cantatas associated with Christmas Day: Christen\, ätzet diesen Tag\, BWV 63\; Magnificat\, BWV 243a\; Sanctus\, BWV 238\; Gelobet seist du\, Jesu Christ\, BWV 91\; Unser Mund sei voll Lachens\, BWV 110\; Ehre sei Gott in der Höhe\, BWV 197a\; Jauchzet\, frohlocket\, BWV 248.1\; Gloria in excelsis Deo\, BWV 191.
+SUMMARY:BWVs 63, 243a, 238, 91, 110, 197a, 248, 191
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristmas Day.\n\nCantatas a
+ ssociated with today:\n\nChristen\, ätzet diesen Tag\, BWV 63\;\nMagnific
+ at\, BWV 243a\;\nSanctus\, BWV 238\;\nGelobet seist du\, Jesu Christ\, BWV
+  91\;\nUnser Mund sei voll Lachens\, BWV 110\;\nEhre sei Gott in der Höhe
+ \, BWV 197a\;\nJauchzet\, frohlocket\, BWV 248.1\;\nGloria in excelsis Deo
+ \, BWV 191.\n\n\n\nBWV 243a is the E-flat Magnificat version associated wi
+ th Christmas 1723\, distinct from BWV 243\, the later D-major version asso
+ ciated with the Visitation.\n\nBrought to you by WTF Bach. Subscribe at WT
+ FBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:5ce4c82a-c63f-41e5-b043-2954675c8763@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271226-jsb-today@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
-SUMMARY:Second day of Christmas — 
-DESCRIPTION:Cantatas associated with Second day of Christmas: Darzu ist erschienen der Sohn Gottes\, BWV 40\; Christum wir sollen loben schon\, BWV 121\; Selig ist der Mann\, BWV 57\; Und es waren Hirten in derselben Gegend\, BWV 248.2.
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nSunday after Christmas.\n\nT
+ he Second Day of Christmas is observed on 26 December. In 2027\, this date
+  also falls on the Sunday after Christmas.\n\nThis is the BETA version of 
+ this calendar. If you see errors or inaccuracies\, please let us know at B
+ ach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 BEGIN:VEVENT
-UID:2918e435-0d22-4251-aae7-b9080f26c058@bach-calendar.local
-DTSTAMP:20261204T095004Z
-DTSTART;VALUE=DATE:20271226
-DTEND;VALUE=DATE:20271227
-SUMMARY:Sunday after Christmas — 
-DESCRIPTION:Cantatas associated with Sunday after Christmas: Tritt auf die Glaubensbahn\, BWV 152\; Das neugeborne Kindelein\, BWV 122\; Gottlob! nun geht das Jahr zu Ende\, BWV 28.
-END:VEVENT
-
-BEGIN:VEVENT
-UID:7c6f7eb2-7186-4da0-82fc-851842c93d21@bach-calendar.local
-DTSTAMP:20261204T095004Z
+UID:wtfbach-20271227-bwvs-64-133-151-248@wtfbach.com
+DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
-SUMMARY:Third day of Christmas — 
-DESCRIPTION:Cantatas associated with Third day of Christmas: Sehet\, welch eine Liebe hat uns der Vater erzeiget\, BWV 64\; Ich freue mich in dir\, BWV 133\; Süßer Trost\, mein Jesus kömmt\, BWV 151\; Herrscher des Himmels\, erhöre das Lallen\, BWV 248.3.
+SUMMARY:BWVs 64, 133, 151, 248
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nThird day of Christmas.\n\nC
+ antatas associated with today:\n\nSehet\, welch eine Liebe hat uns der Vat
+ er erzeiget\, BWV 64\;\nIch freue mich in dir\, BWV 133\;\nSüßer Trost\,
+  mein Jesus kömmt\, BWV 151\;\nHerrscher des Himmels\, erhöre das Lallen
+ \, BWV 248.3.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
-
 END:VCALENDAR
