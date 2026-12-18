@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:J.S. Bach. The Ultimate Calendar
 X-WR-CALDESC:What Happened Today in the Life of J.S. Bach? Music, Performan
- ces, Documents, Births and Deaths. Brought to you by WTF Bach.
+ ces, Documents, Births and Deaths.
 BEGIN:VEVENT
 UID:wtfbach-20270101-bwvs-134a-190-41-16-171-248-iv-143@wtfbach.com
 DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:BWVs 134a, 190, 41, 16, 171, 248/IV, 143
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nNew Year's Day.\n\nAlso obse
- rved in the Lutheran church as the Feast of the Circumcision.\n\nWorks ass
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nNew Year's Day.\n\nAlso, the Feast of the Circumcision.\n\nWorks ass
  ociated with today:\n\nDich loben die lieblichen Strahlen der Sonne\, Anh.
   6 (performed in Köthen on 1 January 1720)\;\nA New Year's congratulatory
   cantata\, Anh. 8 (performed on 1 January 1723)\;\nDie Zeit\, die Tag und 
@@ -33,10 +32,10 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:JSB Today
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiane Sophia (also reco
- rded as Christiana Benedicta Louisa)\, daughter of J.S. Bach\, was baptize
- d on 1 January 1730.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
- om
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiana Benedicta Bach\, 
+ daughter of J.S. Bach\, was baptized on 1 January 1730. She was a differen
+ t child from Christiana Sophia Henrietta Bach.\n\nBrought to you by WTF Ba
+ ch. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270103-bwvs-153-58-248@wtfbach.com
@@ -44,12 +43,12 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:BWVs 153, 58, 248.5
-DESCRIPTION:Today in the Life of J.S. Bach!\n\n\nFirst Sunday after New Yea
- r.\n\nCantatas associated with today:\n\nSchau\, lieber Gott\, wie meine F
- eind\, BWV 153\;\nAch Gott\, wie manches Herzeleid\, BWV 58\;\nEhre sei di
- r\, Gott\, gesungen\, BWV 248.5.\n\nThis is the BETA version of this calen
- dar. If you see errors or inaccuracies\, please let us know at Bach@wtfbac
- h.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nFirst Sunday after New Year.
+ \n\nCantatas associated with today:\n\nSchau\, lieber Gott\, wie meine Fei
+ nd\, BWV 153\;\nAch Gott\, wie manches Herzeleid\, BWV 58\;\nEhre sei dir\
+ , Gott\, gesungen\, BWV 248.5.\n\nThis is the BETA version of this calenda
+ r. If you see errors or inaccuracies\, please let us know at Bach@wtfbach.
+ com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270104-jsb-today@wtfbach.com
@@ -57,9 +56,10 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:JSB Today
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiane Sophia\, daughter
-  of J.S. Bach\, died on 4 January 1730.\n\nBrought to you by WTF Bach. Sub
- scribe at WTFBach.com
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiana Benedicta Bach\, 
+ daughter of J.S. Bach\, died on 4 January 1730. She was a different child 
+ from Christiana Sophia Henrietta Bach.\n\nBrought to you by WTF Bach. Subs
+ cribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270105-jsb-today@wtfbach.com
@@ -67,9 +67,10 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:JSB Today
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach receiving 24 thalers fo
- r performances connected with New Year festivities at the Köthen court on
-  5 January 1728.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach received 24 thalers for
+  performances connected with New Year festivities at the Köthen court on 
+ 5 January 1728.\n\nChristiana Benedicta Bach was buried on 5 January 1730.
+ \n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270106-bwvs-65-123-248-vi@wtfbach.com
@@ -104,9 +105,8 @@ DTEND;VALUE=DATE:20270111
 SUMMARY:JSB Today
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn 10 January 1739\, Johann 
  Elias Bach wrote that J.S. Bach’s new keyboard works were being prepared
-  for publication for the Easter Fair. The identification with Clavier-Übu
- ng III is reported in the source tradition and should be treated cautiousl
- y.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+  for publication for the Easter Fair. \n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270112-bwv-210a@wtfbach.com
@@ -200,8 +200,9 @@ SUMMARY:JSB Today
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nAn annual memorial service a
  ssociated with the Rettenbach legacy was held on 18 January. Bach received
   a cantor's payment in connection with the service\; the music identified 
- in the record is Ecce quomodo moritur by Jacob Handl.\n\nBrought to you by
-  WTF Bach. Subscribe at WTFBach.com
+ in the record is Ecce quomodo moritur by Jacob Handl. The precise year of 
+ this particular service is not established in the calendar materials.\n\nB
+ rought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270120-jsb-today@wtfbach.com
@@ -298,12 +299,12 @@ SUMMARY:BWVs 83, 125, 82
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nCandlemas.\n\nCandlemas.\n\n
  Cantatas associated with today:\n\nErfreute Zeit im neuen Bunde\, BWV 83\;
  \nMit Fried und Freud ich fahr dahin\, BWV 125\;\nIch habe genug\, BWV 82.
- \n\n\n\n\n\nBWV 161 is primarily associated with the 16th Sunday after Tri
- nity\; a later Candlemas use has been proposed\, but is uncertain. BWV 200
-  survives only as a fragmentary aria\; its possible Purification associati
- on is inferred from its Nunc dimittis text.\n\nThis is the BETA version of
-  this calendar. If you see errors or inaccuracies\, please let us know at 
- Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+ \n\nBWV 161 is primarily associated with the 16th Sunday after Trinity\; a
+  later Candlemas use has been proposed\, but is uncertain. BWV 200 survive
+ s only as a fragmentary aria\; its possible Purification association is in
+ ferred from its Nunc dimittis text.\n\nThis is the BETA version of this ca
+ lendar. If you see errors or inaccuracies\, please let us know at Bach@wtf
+ bach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270204-bwv-71@wtfbach.com
@@ -358,10 +359,13 @@ DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:BWVs 208, 249a
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nBirthday of Christian\, Duke
-  of Saxe-Weissenfels.\n\nCantatas associated with today:\n\nWas mir behagt
- \, ist nur die muntre Jagd!\, BWV 208\;\nEntfliehet\, verschwindet\, entwe
- ichet\, ihr Sorgen\, BWV 249a.\n\nBrought to you by WTF Bach. Subscribe at
-  WTFBach.com
+  of Saxe-Weissenfels.\n\nCantatas associated with the occasion:\n\nWas mir
+  behagt\, ist nur die muntre Jagd!\, BWV 208 (performed at Weissenfels on 
+ 21–22 February 1713)\;\nEntfliehet\, verschwindet\, entweichet\, ihr Sor
+ gen\, BWV 249a.\n\nThe Weissenfels performance interval of 21–22 Februar
+ y 1713 is distinct from 23 February 1713\, when Bach’s twins Maria Sophi
+ a and Johann Christoph were born.\n\nBrought to you by WTF Bach. Subscribe
+  at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270228-bwvs-54-80a@wtfbach.com
@@ -380,7 +384,7 @@ UID:wtfbach-20270311-bwv-244@wtfbach.com
 DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:BWV 244
+SUMMARY:JSB Today
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nFelix Mendelssohn conducted 
  a revival performance of Bach's St. Matthew Passion\, BWV 244\, in Berlin 
  in 1829.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
@@ -392,10 +396,10 @@ DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:BWV 182
 DESCRIPTION:Today in the Life of J.S. Bach!\n\nPalm Sunday or Palmarum.\n\n
- Cantatas associated with today:\n\nHimmelskönig\, sei willkommen\, BWV 18
- 2.\n\n\n\n\n\nIn 1714 Palm Sunday coincided with the Annunciation\; BWV 18
- 2 is associated with both occasions.\n\nBrought to you by WTF Bach. Subscr
- ibe at WTFBach.com
+ Cantata associated with today:\n\nHimmelskönig\, sei willkommen\, BWV 182
+  (first performed on Palm Sunday\, 25 March 1714\, when Palm Sunday coinci
+ ded with the Feast of the Visitation).\n\nBrought to you by WTF Bach. Subs
+ cribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270321-jsb-today@wtfbach.com
@@ -413,13 +417,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270324-bwv-244a@wtfbach.com
 DTSTAMP:20261217T180000Z
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
 SUMMARY:BWV 244a
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach's funeral cantata Klagt
- \, Kinder\, klagt es aller Welt\, BWV 244a\, was performed for Prince Leop
- old of Anhalt-Köthen in 1729.\n\nBrought to you by WTF Bach. Subscribe at
-  WTFBach.com
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s funeral cantata Kla
+ gt\, Kinder\, klagt es aller Welt\, BWV 244a\, was performed for Prince Le
+ opold of Anhalt-Cöthen on 23 March 1729\, on the occasion of the intermen
+ t. The funeral sermon followed on 24 March.\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270325-bwvs-182-1@wtfbach.com
@@ -437,12 +442,11 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:BWVs 244, 245, 247
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nGood Friday.\n\nGood Friday 
- or Passionis Domini.\n\nWorks associated with today:\n\nPassio secundum Ma
- tthaeum\, BWV 244\;\nPassio secundum Joannem\, BWV 245\;\nPassio secundum 
- Markum\, BWV 247 (lost\; its attribution and performance history are less 
- certain).\n\nThis is the BETA version of this calendar. If you see errors 
- or inaccuracies\, please let us know at Bach@wtfbach.com\n\nBrought to you
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGood Friday.\n\nWorks associ
+ ated with Good Friday:\n\nPassio secundum Matthaeum\, BWV 244 (performed o
+ n Good Friday 11 April 1727\, 15 April 1729\, and 30 March 1736)\;\nPassio
+  secundum Joannem\, BWV 245\;\nPassio secundum Markum\, BWV 247 (lost\; it
+ s attribution and performance history are less certain).\n\nBrought to you
   by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
@@ -872,11 +876,11 @@ DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XIV or 14th Sunda
  sundes an meinem Leibe\, BWV 25\;\nJesu\, der du meine Seele\, BWV 78\;\nW
  er Dank opfert\, der preiset mich\, BWV 17.\n\nAlso associated with this d
  ate:\n\nGott\, man lobet dich in der Stille\, BWV 120\, performed for a Le
- ipzig council election.\n\n\n\nBWV 120 is the civic town-council inaugurat
- ion cantata of 29 August 1742\, not a Trinity XIV cantata.\n\nThis is the 
- BETA version of this calendar. If you see errors or inaccuracies\, please 
- let us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe a
- t WTFBach.com
+ ipzig council election.\n\nBWV 120 is the civic town-council inauguration 
+ cantata of 29 August 1742\, not a Trinity XIV cantata.\n\nThis is the BETA
+  version of this calendar. If you see errors or inaccuracies\, please let 
+ us know at Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WT
+ FBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20270830-bwvs-212-119@wtfbach.com
@@ -1037,10 +1041,9 @@ DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis XXI or 21st Sunda
   dir\, BWV 38\;\nWas Gott tut\, das ist wohlgetan\, BWV 98\;\nIch habe mei
  ne Zuversicht\, BWV 188.\n\nAlso associated with this date:\n\nLass\, Für
  stin\, lass noch einen Strahl\, BWV 198\, the funeral ode for Electress Ch
- ristiane Eberhardine\, performed on 17 October 1727.\n\n\n\n\n\nBWV 198 be
- longs to the funeral of Queen Christiane Eberhardine (1727)\, not to the S
- unday cantata group.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
- om
+ ristiane Eberhardine\, performed on 17 October 1727.\n\nBWV 198 belongs to
+  the funeral of Queen Christiane Eberhardine (1727)\, not to the Sunday ca
+ ntata group.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20271024-bwvs-89-115-55@wtfbach.com
@@ -1065,11 +1068,11 @@ DESCRIPTION:Today in the Life of J.S. Bach!\n\nReformation Day.\n\nCantatas
  WV 79\;\nGelobet sei der Herr\, mein Gott\, BWV 129\;\nEin feste Burg ist 
  unser Gott\, BWV 80.\n\n23rd Sunday after Trinity.\n\nCantatas associated 
  with today:\n\nNur jedem das Seine\, BWV 163\;\nWohl dem\, der sich auf se
- inen Gott\, BWV 139\;\nFalsche Welt\, dir trau ich nicht\, BWV 52.\n\n\n\n
- BWV 129 was first performed on Trinity Sunday\, 7 June 1727\; that is dist
- inct from its later Reformation association.\n\nThis is the BETA version o
- f this calendar. If you see errors or inaccuracies\, please let us know at
-  Bach@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+ inen Gott\, BWV 139\;\nFalsche Welt\, dir trau ich nicht\, BWV 52.\n\nBWV 
+ 129 was first performed on Trinity Sunday\, 7 June 1727\; that is distinct
+  from its later Reformation association.\n\nThis is the BETA version of th
+ is calendar. If you see errors or inaccuracies\, please let us know at Bac
+ h@wtfbach.com\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20271102-bwv-194@wtfbach.com
@@ -1077,10 +1080,10 @@ DTSTAMP:20261217T180000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:BWV 194
-DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach performed Höchsterwün
- schtes Freudenfest\, BWV 194\, for the consecration of the Störmthal chur
- ch and organ in 1723.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.
- com
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAround 2 November 1723\, Bac
+ h performed Höchsterwünschtes Freudenfest\, BWV 194\, for the consecrati
+ on of the Störmthal church and organ. The day is approximate.\n\nBrought 
+ to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20271107-bwvs-60-26@wtfbach.com
@@ -1196,10 +1199,10 @@ DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristmas Day.\n\nCantatas a
  at\, BWV 243a\;\nSanctus\, BWV 238\;\nGelobet seist du\, Jesu Christ\, BWV
   91\;\nUnser Mund sei voll Lachens\, BWV 110\;\nEhre sei Gott in der Höhe
  \, BWV 197a\;\nJauchzet\, frohlocket\, BWV 248.1\;\nGloria in excelsis Deo
- \, BWV 191.\n\n\n\nBWV 243a is the E-flat Magnificat version associated wi
- th Christmas 1723\, distinct from BWV 243\, the later D-major version asso
- ciated with the Visitation.\n\nBrought to you by WTF Bach. Subscribe at WT
- FBach.com
+ \, BWV 191.\n\nBWV 243a is the E-flat Magnificat version associated with C
+ hristmas 1723\, distinct from BWV 243\, the later D-major version associat
+ ed with the Visitation.\n\nBrought to you by WTF Bach. Subscribe at WTFBac
+ h.com
 END:VEVENT
 BEGIN:VEVENT
 UID:wtfbach-20271226-jsb-today@wtfbach.com
@@ -1224,5 +1227,1022 @@ DESCRIPTION:Today in the Life of J.S. Bach!\n\nThird day of Christmas.\n\nC
  er erzeiget\, BWV 64\;\nIch freue mich in dir\, BWV 133\;\nSüßer Trost\,
   mein Jesus kömmt\, BWV 151\;\nHerrscher des Himmels\, erhöre das Lallen
  \, BWV 248.3.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0503-1694-05-03-burial-of-bach-s-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBurial of Bach’s mother\, 
+ Elisabeth Bach. (1694)\n\nBrought to you by WTF Bach. Subscribe at WTFBach
+ .com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1023-1694-10-23-wedding-of-bach-s@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nWedding of Bach’s elder br
+ other Johann Christoph in Ohrdruf\; Bach’s father and Johann Pachelbel p
+ erformed. (1694)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1127-1694-11-27-bach-s-father-joh@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s father\, Johann Amb
+ rosius\, married Barbara Margaretha Bartholomaei (née Keul). (1694)\n\nBr
+ ought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0220-1695-02-20-death-and-burial-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nDeath and burial of Bach’s
+  father\, Johann Ambrosius. (1695)\n\nBrought to you by WTF Bach. Subscrib
+ e at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0224-1695-02-24-johann-sebastian-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Sebastian and his bro
+ ther Johann Jacob joined their elder brother’s household in Ohrdruf. (16
+ 95)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0315-1700-03-15-bach-left-for-l-n@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach left for Lüneburg. (17
+ 00)\n\nMaria Sophia\, Bach’s infant daughter\, was buried. (1713)\n\nBac
+ h’s petition concerning his inheritance from the Lammerhirt estate is da
+ ted in Cöthen\, 15 March. (1722)\n\nBrought to you by WTF Bach. Subscribe
+  at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0709-1702-07-09-bach-applied-for-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach applied for the organis
+ t position at St Jacobi\, Sangerhausen. (1702)\n\nBrought to you by WTF Ba
+ ch. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0221-1706-02-21-disciplinary-prob@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nDisciplinary problems were d
+ iscussed with the Arnstadt consistory. (1706)\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0424-1707-04-24-easter-sunday-aud@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nOn Easter Sunday\, Bach audi
+ tioned at St Blasius’s Church in Mühlhausen and performed a cantata\; i
+ ts identification as BWV 4 is possible but not certain. (1707)\n\nBach re-
+ examined the organ at Stöntzsch. (1706)\n\nBrought to you by WTF Bach. Su
+ bscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0524-1707-05-24-m-hlhausen-parish@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nMühlhausen parish meeting d
+ iscussed filling the St Blasius organist post and directed that Bach be in
+ vited to negotiate. (1707)\n\nBrought to you by WTF Bach. Subscribe at WTF
+ Bach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0614-1707-06-14-bach-appeared-bef@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach appeared before parish 
+ deputies\, discussed salary and benefits\, and agreed in principle to acce
+ pt the St Blasius post. (1707)\n\nWilhelm Friedemann and Carl Philipp Eman
+ uel Bach enrolled at the St Thomas School. (1723)\n\nBrought to you by WTF
+  Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0615-1707-06-15-formal-certificat@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nFormal certificate of appoin
+ tment as organist at St Blasius’s\, Mühlhausen. (1707)\n\nBrought to yo
+ u by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0629-1707-06-29-bach-appeared-bef@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach requested dismissal fro
+ m Arnstadt after accepting the Mühlhausen call and returned the organ key
+ s. This is not the later Weimar appointment. (1707)\n\nChristiana Sophia H
+ enrietta Bach died\; she was buried on 1 July. (1726)\n\nBach was ill and 
+ sent Wilhelm Friedemann to Halle to invite Handel to Leipzig\; Bach himsel
+ f did not travel. (1729)\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0701-1707-07-01-bach-began-as-org@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach began as organist at St
+  Blasius’s in Mühlhausen. (1707)\n\nBrought to you by WTF Bach. Subscri
+ be at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1017-1707-10-17-bach-married-mari@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach married Maria Barbara i
+ n Dornheim. (1707)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0625-1708-06-25-bach-was-appointe@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach was appointed organist 
+ and chamber musician at the Weimar court and obtained dismissal from Mühl
+ hausen.\n\nBach examined and dedicated the organ at the Salvator Church in
+  Gera. (1708)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1229-1708-12-29-daughter-catharin@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nDaughter Catharina Dorothea 
+ was baptized. (1708)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1026-1710-10-26-bach-examined-and@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach examined and dedicated 
+ the organ at Traubach\, near Weimar. (1710)\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1122-1710-11-22-wilhelm-friedeman@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nWilhelm Friedemann Bach was 
+ born. (1710)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0708-1713-07-08-baptism-of-johann@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBaptism in Ohrdruf of Johann
+  Sebastian Bach\, son of J.S. Bach’s brother Johann Christoph — Bach
+ ’s nephew\, not J.S. Bach. (1713)\n\nBrought to you by WTF Bach. Subscri
+ be at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0907-1713-09-07-bach-participated@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach participated in the fes
+ tive dedication of the newly built St Jacobi Church in Weimar. (1713)\n\nJ
+ ohann Christian Bach was baptized. (1735)\n\nBrought to you by WTF Bach. S
+ ubscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0302-1714-03-02-bach-was-appointe@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach was appointed concertma
+ ster at the Weimar court. (1714)\n\nBrought to you by WTF Bach. Subscribe 
+ at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0308-1714-03-08-carl-philipp-eman@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nCarl Philipp Emanuel Bach wa
+ s born on 8 March. A genealogical statement gives 14 March\, but the paris
+ h-register date and the chronology and family list use 8 March. (1714)\n\n
+ Brought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0511-1715-05-11-johann-gottfried-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Gottfried Bernhard Ba
+ ch was born\; the baptism record says he was baptized the following day. (
+ 1715)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0512-1715-05-12-johann-gottfried-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Gottfried Bernhard Ba
+ ch was baptized. (1715)\n\nBrought to you by WTF Bach. Subscribe at WTFBac
+ h.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0731-1716-07-31-bach-examined-the@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach examined the organ at S
+ t Augustine’s Church in Erfurt. (1716)\n\nBrought to you by WTF Bach. Su
+ bscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0805-1717-08-05-bach-signed-the-c@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach signed the contractual 
+ agreement to accept the Cöthen Kapellmeister position. (1717)\n\nBrought 
+ to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1202-1717-12-02-bach-moved-to-c-t@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach moved to Cöthen to tak
+ e up the Kapellmeister position\; he had signed the contractual agreement 
+ on 5 August. (1717)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1115-1718-11-15-leopold-augustus-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nLeopold Augustus Bach was bo
+ rn. (1718)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1117-1718-11-17-leopold-augustus-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nLeopold Augustus Bach was ba
+ ptized. (1718)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0928-1719-09-28-bach-made-an-unsu@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach made an unsuccessful at
+ tempt to meet George Frideric Handel in Halle. (1719)\n\nBach gave the ded
+ ication recital at St Martin’s Church in Kassel after examining the orga
+ n. (1732)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0222-1721-02-22-prince-leopold-of@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nPrince Leopold of Anhalt-Cö
+ then married Princess Henrietta of Anhalt-Bernburg. (1721)\n\nRegina Susan
+ na Bach was baptized. (1742)\n\nBrought to you by WTF Bach. Subscribe at W
+ TFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0325-1721-03-25-dedication-of-the@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nDedication of the Brandenbur
+ g Concertos. (1721)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1211-1721-12-11-bach-s-brother-jo@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s brother Johann Jaco
+ b\, a court musician in Stockholm\, died. (1721)\n\nBrought to you by WTF 
+ Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0416-1722-04-16-bach-s-brother-jo@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s brother Johann Chri
+ stoph\, organist in Ohrdruf\, died. (1722)\n\nBrought to you by WTF Bach. 
+ Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0809-1722-08-09-bach-made-a-guest@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach made a guest performanc
+ e in Zerbst for the birthday of Prince Johann August of Anhalt-Zerbst. (17
+ 22)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0413-1723-04-13-bach-requested-an@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach requested and received 
+ dismissal from Cöthen\, retaining his title as princely Kapellmeister. (1
+ 723)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0419-1723-04-19-bach-signed-the-p@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach signed the provisional 
+ contract with Leipzig’s town council. (1723)\n\nBrought to you by WTF Ba
+ ch. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0422-1723-04-22-bach-was-elected-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach was elected cantor and 
+ music director at St Thomas’s by the Leipzig town council. (1723)\n\nBro
+ ught to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0505-1723-05-05-bach-signed-the-f@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach signed the final contra
+ ct with the Leipzig town council. (1723)\n\nBrought to you by WTF Bach. Su
+ bscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0508-1723-05-08-bach-underwent-th@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach underwent the theologic
+ al examination by professors Schmid and Deyling. (1723)\n\nBach gave an or
+ gan recital at the Church of the Holy Spirit in Berlin and visited the new
+  opera house. (1747)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0513-1723-05-13-bach-signed-the-v@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach signed the visitation a
+ rticle. (1723)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0515-1723-05-15-bach-received-his@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach received his first Leip
+ zig salary payment. (1723)\n\nBrought to you by WTF Bach. Subscribe at WTF
+ Bach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0516-1723-05-16-whitsunday-bach-s@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nWhitsunday: Bach’s first p
+ erformance at St Paul’s (the University Church) in Leipzig. (1723)\n\nBr
+ ought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0522-1723-05-22-bach-s-family-mov@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s family moved to Lei
+ pzig and into the St Thomas School apartment. (1723)\n\nBrought to you by 
+ WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0601-1723-06-01-bach-s-formal-ins@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s formal installation
+  at the St Thomas School. (1723)\n\nBrought to you by WTF Bach. Subscribe 
+ at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0226-1724-02-26-gottfried-heinric@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGottfried Heinrich Bach was 
+ born. (1724)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0227-1724-02-27-gottfried-heinric@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGottfried Heinrich Bach was 
+ baptized. (1724)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0414-1725-04-14-christian-gottlie@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristian Gottlieb Bach was 
+ baptized. (1725)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0914-1725-09-14-bach-gave-organ-r@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach gave organ recitals at 
+ St Sophia’s in Dresden. (1725)\n\nBach gave an organ recital at St Sophi
+ a’s in Dresden. (1731)\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0405-1726-04-05-elisabeth-juliana@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nElisabeth Juliana Friederica
+  Bach was baptized. (1726)\n\nBrought to you by WTF Bach. Subscribe at WTF
+ Bach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1101-1726-11-01-announcement-of-t@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAnnouncement of the Clavier-
+ Übung\, BWV 825. (1726)\n\nErnestus Andreas Bach died\; he was buried on 
+ 2 November. (1727)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1030-1727-10-30-ernestus-andreas-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nErnestus Andreas Bach was ba
+ ptized. (1727)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1102-1727-11-02-ernestus-andreas-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nErnestus Andreas Bach was bu
+ ried. (1727)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0921-1728-09-21-christian-gottlie@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristian Gottlieb Bach died
+ \; he was buried on 22 September. (1728)\n\nBrought to you by WTF Bach. Su
+ bscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1010-1728-10-10-regina-johanna-ba@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nRegina Johanna Bach was bapt
+ ized. (1728)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1119-1728-11-19-prince-leopold-of@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nPrince Leopold of Anhalt-Cö
+ then died. (1728)\n\nBach was appointed Royal Polish and Electoral Saxon C
+ ourt Composer. (1736)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.
+ com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0730-1729-07-30-friedelena-margar@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nFriedelena Margaretha Bach\,
+  sister of Maria Barbara\, was buried. (1729)\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0407-1730-04-07-good-friday-bach-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGood Friday: Bach added mate
+ rial to an anonymous St Luke Passion\, BWV 246. (1724\; 1730)\n\nBrought t
+ o you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0823-1730-08-23-bach-s-memorandum@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s Memorandum of a Wel
+ l-Appointed Church Music. (1730)\n\nBrought to you by WTF Bach. Subscribe 
+ at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0318-1731-03-18-christiana-doroth@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiana Dorothea Bach was
+  baptized. (1731)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0913-1731-09-13-bach-attended-the@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach attended the premiere o
+ f Hasse’s opera Cleofide in Dresden. (1731)\n\nBrought to you by WTF Bac
+ h. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1112-1731-11-12-bach-examined-the@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach examined the organ at S
+ töntzsch. (1731)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0605-1732-06-05-renovations-of-th@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nRenovations of the St Thomas
+  School were nearly completed\; Bach and his family returned to their resi
+ dence\, and the renovated school was dedicated (BWV Anh. 18). (1732)\n\nBr
+ ought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0621-1732-06-21-johann-christoph-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Christoph Friedrich B
+ ach was born. (1732)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0623-1732-06-23-johann-christoph-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Christoph Friedrich B
+ ach was baptized. (1732)\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0831-1732-08-31-christiana-doroth@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nChristiana Dorothea Bach die
+ d and was buried. (1732)\n\nBrought to you by WTF Bach. Subscribe at WTFBa
+ ch.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0106-1733-01-06-a-leipzig-newspap@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nA Leipzig newspaper announce
+ d a Bach-led Collegium Musicum concert for the evening of 6 January 1733 a
+ t Zimmermann’s Coffeehouse. (1733\; 1735)\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0425-1733-04-25-regina-johanna-ba@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nRegina Johanna Bach died\; s
+ he was buried on 26 April. (1733)\n\nBrought to you by WTF Bach. Subscribe
+  at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0617-1733-06-17-bach-s-collegium-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach’s Collegium Musicum r
+ esumed public concerts at Zimmermann’s Garden after the state mourning s
+ uspension. (1733)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1105-1733-11-05-johann-august-abr@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann August Abraham Bach w
+ as baptized. (1733)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.co
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1106-1733-11-06-johann-august-abr@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann August Abraham Bach d
+ ied. (1733)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1121-1734-11-21-johann-august-ern@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann August Ernesti was in
+ stalled as rector of the St Thomas School. (1734)\n\nBrought to you by WTF
+  Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0717-1736-07-17-bach-planned-to-b@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach planned to be absent fr
+ om Leipzig for two weeks. (1736)\n\nBrought to you by WTF Bach. Subscribe 
+ at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0304-1737-03-04-bach-temporarily-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach temporarily resigned as
+  director of the Collegium Musicum. (1737)\n\nBrought to you by WTF Bach. 
+ Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0514-1737-05-14-bach-learned-of-j@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach learned of Johann Adolp
+ h Scheibe’s critique of his music. (1737)\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1020-1737-10-20-daughter-johanna-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nDaughter Johanna Carolina Ba
+ ch was baptized. (1737)\n\nBrought to you by WTF Bach. Subscribe at WTFBac
+ h.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1212-1737-12-12-a-royal-decree-wa@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nA royal decree was issued in
+  the dispute between Bach and rector Johann August Ernesti. (1737)\n\nBrou
+ ght to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0527-1739-05-27-johann-gottfried-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Gottfried Bernhard Ba
+ ch died in Jena. (1739)\n\nBrought to you by WTF Bach. Subscribe at WTFBac
+ h.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1002-1739-10-02-bach-resumed-the-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach resumed the directorshi
+ p of the Collegium Musicum. (1739)\n\nBrought to you by WTF Bach. Subscrib
+ e at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-1031-1742-10-31-johann-elias-bach@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Elias Bach left Leipz
+ ig and his post as Bach’s secretary and children’s tutor. (1742)\n\nBr
+ ought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0807-1746-08-07-bach-examined-the@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach examined the organ in Z
+ schortau\, near Leipzig. (1746)\n\nBrought to you by WTF Bach. Subscribe a
+ t WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0507-1747-05-07-bach-met-frederic@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach met Frederick II at Pot
+ sdam. (1747)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0402-1749-04-02-bach-corresponded@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach corresponded with Count
+  Questenberg. (1749)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0506-1749-05-06-bach-sold-a-forte@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nBach sold a fortepiano to Co
+ unt Branitzky of Poland. (1749)\n\nBrought to you by WTF Bach. Subscribe a
+ t WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0608-1749-06-08-gottlob-harrer-s-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nGottlob Harrer’s premature
+  audition for the Thomaskantor post took place at the “Three Swans” co
+ ncert hall at the request of his patron. (1749)\n\nBrought to you by WTF B
+ ach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0504-1750-05-04-johann-gottfried-@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Gottfried Müthel\, B
+ ach’s last pupil\, arrived in Leipzig. (1750)\n\nBrought to you by WTF B
+ ach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0722-1750-07-22-after-a-stroke-ba@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAfter a stroke\, Bach receiv
+ ed his last communion at home. This is distinct from his death on 28 July.
+  (1750)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0323-bach-baptism@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJ.S. Bach was baptized at St
+  George’s Church in Eisenach on 23 March. This is his baptism date\, not
+  his birth date\, which was 21 March. (1685)\n\nBrought to you by WTF Bach
+ . Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0204-muehlhausen-elections@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAt the Mühlhausen town-coun
+ cil elections\, Bach made guest performances of lost cantatas on 4 Februar
+ y in two successive years. These were distinct from the 1708 council-elect
+ ion performance of BWV 71. (1709\; 1710)\n\nBrought to you by WTF Bach. Su
+ bscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0223-bach-twins@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTwins Maria Sophia and Johan
+ n Christoph were born on 23 February. Johann Christoph died shortly after 
+ birth. The Weissenfels performance of BWV 208 took place on 21–22 Februa
+ ry\, not on the twins’ birth date. (1713)\n\nBrought to you by WTF Bach.
+  Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0905-johann-christian-birth@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJohann Christian Bach\, the 
+ youngest son of J.S. Bach\, was born on 5 September. He was baptized on 7 
+ September. (1735)\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-2027-nbr-0707-maria-barbara-musical-offering@wtfbach.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:JSB Today
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nMaria Barbara Bach was burie
+ d in Cöthen on 7 July. (1720) On 7 July\, Bach signed the dedication of t
+ he Musical Offering\, BWV 1079\, in Leipzig. This is the dedication signat
+ ure date\, not the date of engraving or publication. (1747)\n\nBrought to 
+ you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20270214-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nInvocavit — First Sunday i
+ n Lent (2027).\n\nNo cantata is listed for this Sunday in the current cale
+ ndar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20270307-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nLaetare — Fourth Sunday in
+  Lent (2027).\n\nNo cantata is listed for this Sunday in the current calen
+ dar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20270314-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nJudica — Fifth Sunday in L
+ ent (2027).\n\nNo cantata is listed for this Sunday in the current calenda
+ r.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20270627-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis V — Fifth Sunda
+ y after Trinity (2027).\n\nNo cantata is listed for this Sunday in the cur
+ rent calendar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20270711-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nTrinitatis VII — Seventh S
+ unday after Trinity (2027).\n\nNo cantata is listed for this Sunday in the
+  current calendar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20271205-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAdvent II — Second Sunday 
+ in Advent (2027).\n\nNo cantata is listed for this Sunday in the current c
+ alendar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wtfbach-20271219-sunday@wtfbach.com
+DTSTAMP:20261218T114200Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Sunday
+DESCRIPTION:Today in the Life of J.S. Bach!\n\nAdvent IV — Fourth Sunday 
+ in Advent (2027).\n\nNo cantata is listed for this Sunday in the current c
+ alendar.\n\nBrought to you by WTF Bach. Subscribe at WTFBach.com
 END:VEVENT
 END:VCALENDAR
